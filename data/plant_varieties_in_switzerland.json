@@ -37500,7 +37500,7 @@
       },
       "currentlyRelevantDenomination": {
         "denomination": "Ferris",
-        "status": "Published",
+        "status": "Approved",
         "validFrom": "2026-04-15"
       },
       "denominations": [
@@ -37508,7 +37508,7 @@
           "denomination": "Ferris",
           "statusHistory": [
             {
-              "status": "Published",
+              "status": "Approved",
               "validFrom": "2026-04-15"
             },
             {
@@ -49586,10 +49586,15 @@
         }
       ],
       "plantBreedersRight": {
-        "status": "Application",
+        "status": "Registered",
         "request": {
           "number": "23-3590",
           "entryDate": "2023-08-21"
+        },
+        "register": {
+          "number": "26.3300",
+          "grantOfProtection": "2026-09-30",
+          "maxProtectionYears": 25
         },
         "contacts": {
           "agent": {
@@ -51581,11 +51586,11 @@
         },
         "contacts": {
           "agent": {
-            "name": "Micheli \u0026 Cie SA",
-            "address": "Rue de Gen\u00E8ve 122",
+            "name": "E. Blum \u0026 Co. AG",
+            "address": "Hofwiesenstrasse 349",
             "postBox": "",
-            "postalCode": "1226",
-            "city": "Th\u00F4nex",
+            "postalCode": "8050",
+            "city": "Z\u00FCrich",
             "country": "CH"
           }
         }
@@ -55341,11 +55346,11 @@
         },
         "contacts": {
           "agent": {
-            "name": "Micheli \u0026 Cie SA",
-            "address": "Rue de Gen\u00E8ve 122",
+            "name": "E. Blum \u0026 Co. AG",
+            "address": "Hofwiesenstrasse 349",
             "postBox": "",
-            "postalCode": "1226",
-            "city": "Th\u00F4nex",
+            "postalCode": "8050",
+            "city": "Z\u00FCrich",
             "country": "CH"
           }
         }
@@ -65119,11 +65124,11 @@
         },
         "contacts": {
           "agent": {
-            "name": "Micheli \u0026 Cie SA",
-            "address": "Rue de Gen\u00E8ve 122",
+            "name": "E. Blum \u0026 Co. AG",
+            "address": "Hofwiesenstrasse 349",
             "postBox": "",
-            "postalCode": "1226",
-            "city": "Th\u00F4nex",
+            "postalCode": "8050",
+            "city": "Z\u00FCrich",
             "country": "CH"
           }
         }
@@ -66246,12 +66251,12 @@
       "contacts": {
         "owners": [
           {
-            "name": "Proprietary Fruits Varieties (Contracts), LLC",
-            "address": "6920 S Cimarron Rd, Ste 100",
+            "name": "Comercial ALFA Ltda.",
+            "address": "Longitudinal Sur, Km 174,",
             "postBox": "",
-            "postalCode": "NV 89113",
-            "city": "Las Vegas",
-            "country": "US"
+            "postalCode": "3340000",
+            "city": "Teno, Curico",
+            "country": "CL"
           }
         ],
         "breeders": [
@@ -81469,12 +81474,12 @@
       "contacts": {
         "owners": [
           {
-            "name": "Proprietary Fruits Varieties (Contracts), LLC",
-            "address": "6920 S Cimarron Rd, Ste 100",
+            "name": "Comercial ALFA Ltda.",
+            "address": "Longitudinal Sur, Km 174,",
             "postBox": "",
-            "postalCode": "NV 89113",
-            "city": "Las Vegas",
-            "country": "US"
+            "postalCode": "3340000",
+            "city": "Teno, Curico",
+            "country": "CL"
           }
         ],
         "breeders": [
@@ -103300,10 +103305,15 @@
         }
       ],
       "plantBreedersRight": {
-        "status": "Application",
+        "status": "Registered",
         "request": {
           "number": "24-3618",
           "entryDate": "2024-04-02"
+        },
+        "register": {
+          "number": "26.3301",
+          "grantOfProtection": "2026-09-30",
+          "maxProtectionYears": 30
         },
         "contacts": {
           "agent": {
@@ -104181,7 +104191,7 @@
       },
       "currentlyRelevantDenomination": {
         "denomination": "KLEPZ 25942",
-        "status": "Published",
+        "status": "Approved",
         "validFrom": "2026-05-26"
       },
       "denominations": [
@@ -104189,7 +104199,7 @@
           "denomination": "KLEPZ 25942",
           "statusHistory": [
             {
-              "status": "Published",
+              "status": "Approved",
               "validFrom": "2026-05-26"
             },
             {
@@ -109228,6 +109238,58 @@
             "postalCode": "01561",
             "city": "Thiendorf",
             "country": "DE"
+          }
+        ]
+      }
+    },
+    {
+      "id": "7c7edcd9-2df5-496b-bbcf-ebb031759dc6",
+      "dossierStatus": "Finalized",
+      "breedersReference": "PPMG717.19",
+      "breedingCountry": "CH",
+      "cropCategory": "Agricultural Crops",
+      "botanicalInformation": {
+        "family": "Poaceae",
+        "genus": "Triticum L.",
+        "species": "Triticum turgidum L. subsp. dicoccum (Schrank ex Sch\u00FCbl.) Thell.",
+        "upovCode": "TRITI_TUR_DIC"
+      },
+      "plantBreedersRight": {
+        "status": "Application",
+        "request": {
+          "number": "26-3744",
+          "entryDate": "2026-09-11"
+        },
+        "contacts": {
+          "agent": {
+            "name": "Getreidez\u00FCchtung Peter Kunz",
+            "address": "Seestrasse 6",
+            "postBox": "",
+            "postalCode": "8714",
+            "city": "Feldbach",
+            "country": "CH"
+          }
+        }
+      },
+      "contacts": {
+        "owners": [
+          {
+            "name": "Getreidez\u00FCchtung Peter Kunz",
+            "address": "Seestrasse 6",
+            "postBox": "",
+            "postalCode": "8714",
+            "city": "Feldbach",
+            "country": "CH"
+          }
+        ],
+        "breeders": [
+          {
+            "name": "Getreidez\u00FCchtung Peter Kunz",
+            "address": "Seestrasse 6",
+            "postBox": "",
+            "postalCode": "8714",
+            "city": "Feldbach",
+            "country": "CH"
           }
         ]
       }
@@ -134845,10 +134907,15 @@
         }
       ],
       "plantBreedersRight": {
-        "status": "Application",
+        "status": "Registered",
         "request": {
           "number": "20-3361",
           "entryDate": "2020-10-13"
+        },
+        "register": {
+          "number": "26.3298",
+          "grantOfProtection": "2026-09-30",
+          "maxProtectionYears": 25
         },
         "contacts": {
           "agent": {
@@ -135784,12 +135851,12 @@
       "contacts": {
         "owners": [
           {
-            "name": "Proprietary Fruits Varieties (Contracts), LLC",
-            "address": "6920 S Cimarron Rd, Ste 100",
+            "name": "Comercial ALFA Ltda.",
+            "address": "Longitudinal Sur, Km 174,",
             "postBox": "",
-            "postalCode": "NV 89113",
-            "city": "Las Vegas",
-            "country": "US"
+            "postalCode": "3340000",
+            "city": "Teno, Curico",
+            "country": "CL"
           }
         ],
         "breeders": [
@@ -135904,7 +135971,7 @@
       },
       "currentlyRelevantDenomination": {
         "denomination": "MD02UNIBO",
-        "status": "Published",
+        "status": "Approved",
         "validFrom": "2026-05-29"
       },
       "denominations": [
@@ -135912,7 +135979,7 @@
           "denomination": "MD02UNIBO",
           "statusHistory": [
             {
-              "status": "Published",
+              "status": "Approved",
               "validFrom": "2026-05-29"
             },
             {
@@ -145788,7 +145855,7 @@
       },
       "currentlyRelevantDenomination": {
         "denomination": "Finette",
-        "status": "Published",
+        "status": "Approved",
         "validFrom": "2026-04-15"
       },
       "denominations": [
@@ -145796,7 +145863,7 @@
           "denomination": "Finette",
           "statusHistory": [
             {
-              "status": "Published",
+              "status": "Approved",
               "validFrom": "2026-04-15"
             },
             {
@@ -145891,11 +145958,11 @@
         },
         "contacts": {
           "agent": {
-            "name": "Micheli \u0026 Cie SA",
-            "address": "Rue de Gen\u00E8ve 122",
+            "name": "E. Blum \u0026 Co. AG",
+            "address": "Hofwiesenstrasse 349",
             "postBox": "",
-            "postalCode": "1226",
-            "city": "Th\u00F4nex",
+            "postalCode": "8050",
+            "city": "Z\u00FCrich",
             "country": "CH"
           }
         }
@@ -146794,7 +146861,7 @@
       },
       "currentlyRelevantDenomination": {
         "denomination": "KLEPZ 25935",
-        "status": "Published",
+        "status": "Approved",
         "validFrom": "2026-05-26"
       },
       "denominations": [
@@ -146802,7 +146869,7 @@
           "denomination": "KLEPZ 25935",
           "statusHistory": [
             {
-              "status": "Published",
+              "status": "Approved",
               "validFrom": "2026-05-26"
             },
             {
@@ -157273,11 +157340,11 @@
         },
         "contacts": {
           "agent": {
-            "name": "Micheli \u0026 Cie SA",
-            "address": "Rue de Gen\u00E8ve 122",
+            "name": "E. Blum \u0026 Co. AG",
+            "address": "Hofwiesenstrasse 349",
             "postBox": "",
-            "postalCode": "1226",
-            "city": "Th\u00F4nex",
+            "postalCode": "8050",
+            "city": "Z\u00FCrich",
             "country": "CH"
           }
         }
@@ -160006,10 +160073,15 @@
         }
       ],
       "plantBreedersRight": {
-        "status": "Application",
+        "status": "Registered",
         "request": {
           "number": "21-3486",
           "entryDate": "2021-10-08"
+        },
+        "register": {
+          "number": "26.3299",
+          "grantOfProtection": "2026-09-30",
+          "maxProtectionYears": 30
         },
         "contacts": {
           "agent": {
@@ -162931,6 +163003,7 @@
     {
       "id": "b3d32238-f0d5-42a4-b920-e40270af43ac",
       "dossierStatus": "Finalized",
+      "breedingCountry": "US",
       "cropCategory": "Fruit and berries",
       "botanicalInformation": {
         "family": "Rosaceae",
@@ -193683,7 +193756,7 @@
       },
       "currentlyRelevantDenomination": {
         "denomination": "KLEPP 26975",
-        "status": "Published",
+        "status": "Approved",
         "validFrom": "2026-05-26"
       },
       "denominations": [
@@ -193691,7 +193764,7 @@
           "denomination": "KLEPP 26975",
           "statusHistory": [
             {
-              "status": "Published",
+              "status": "Approved",
               "validFrom": "2026-05-26"
             },
             {
@@ -209423,7 +209496,7 @@
       },
       "currentlyRelevantDenomination": {
         "denomination": "Fardao",
-        "status": "Published",
+        "status": "Approved",
         "validFrom": "2026-04-15"
       },
       "denominations": [
@@ -209431,7 +209504,7 @@
           "denomination": "Fardao",
           "statusHistory": [
             {
-              "status": "Published",
+              "status": "Approved",
               "validFrom": "2026-04-15"
             },
             {
@@ -213505,7 +213578,7 @@
         }
       ],
       "plantBreedersRight": {
-        "status": "Rejected",
+        "status": "Application",
         "request": {
           "number": "24-3641",
           "entryDate": "2024-08-23"

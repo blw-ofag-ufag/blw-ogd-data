@@ -898,6 +898,7 @@
         "register": {
           "number": "22.3005",
           "grantOfProtection": "2022-05-31",
+          "endOfProtection": "2026-12-31",
           "maxProtectionYears": 25
         },
         "contacts": {
@@ -1054,6 +1055,7 @@
         "register": {
           "number": "26.3235",
           "grantOfProtection": "2026-01-31",
+          "endOfProtection": "2026-12-31",
           "maxProtectionYears": 25
         },
         "contacts": {
@@ -9475,6 +9477,7 @@
         "register": {
           "number": "03.1609",
           "grantOfProtection": "2003-11-30",
+          "endOfProtection": "2026-12-31",
           "maxProtectionYears": 25
         },
         "contacts": {
@@ -17443,11 +17446,11 @@
         },
         "contacts": {
           "agent": {
-            "name": "Swiss-Seedservice",
-            "address": "Route de Portalban 40",
+            "name": "Bovard AG",
+            "address": "Optingenstrasse 16",
             "postBox": "",
-            "postalCode": "1567",
-            "city": "Delley",
+            "postalCode": "3013",
+            "city": "Bern",
             "country": "CH"
           }
         }
@@ -18390,6 +18393,7 @@
         "register": {
           "number": "26.3241",
           "grantOfProtection": "2026-02-28",
+          "endOfProtection": "2026-12-31",
           "maxProtectionYears": 25
         },
         "contacts": {
@@ -21604,6 +21608,7 @@
         "register": {
           "number": "26.3227",
           "grantOfProtection": "2026-01-31",
+          "endOfProtection": "2026-12-31",
           "maxProtectionYears": 25
         },
         "contacts": {
@@ -26909,6 +26914,7 @@
         "register": {
           "number": "12.2396",
           "grantOfProtection": "2012-12-31",
+          "endOfProtection": "2026-12-31",
           "maxProtectionYears": 25
         },
         "contacts": {
@@ -28705,7 +28711,7 @@
       },
       "currentlyRelevantDenomination": {
         "denomination": "KSG 19 A",
-        "status": "Published",
+        "status": "Approved",
         "validFrom": "2026-06-08"
       },
       "denominations": [
@@ -28713,7 +28719,7 @@
           "denomination": "KSG 19 A",
           "statusHistory": [
             {
-              "status": "Published",
+              "status": "Approved",
               "validFrom": "2026-06-08"
             },
             {
@@ -29301,10 +29307,15 @@
         }
       ],
       "plantBreedersRight": {
-        "status": "Application",
+        "status": "Registered",
         "request": {
           "number": "25-3674",
           "entryDate": "2025-05-06"
+        },
+        "register": {
+          "number": "26.3303",
+          "grantOfProtection": "2026-11-30",
+          "maxProtectionYears": 25
         },
         "contacts": {
           "agent": {
@@ -35491,7 +35502,7 @@
       },
       "currentlyRelevantDenomination": {
         "denomination": "Ferosa",
-        "status": "Published",
+        "status": "Approved",
         "validFrom": "2026-07-13"
       },
       "denominations": [
@@ -35499,7 +35510,7 @@
           "denomination": "Ferosa",
           "statusHistory": [
             {
-              "status": "Published",
+              "status": "Approved",
               "validFrom": "2026-07-13"
             },
             {
@@ -37139,6 +37150,7 @@
         "register": {
           "number": "15.2591",
           "grantOfProtection": "2015-10-31",
+          "endOfProtection": "2026-12-31",
           "maxProtectionYears": 25
         },
         "contacts": {
@@ -37526,11 +37538,11 @@
         },
         "contacts": {
           "agent": {
-            "name": "Swiss-Seedservice",
-            "address": "Route de Portalban 40",
+            "name": "Bovard AG",
+            "address": "Optingenstrasse 16",
             "postBox": "",
-            "postalCode": "1567",
-            "city": "Delley",
+            "postalCode": "3013",
+            "city": "Bern",
             "country": "CH"
           }
         }
@@ -38533,6 +38545,7 @@
         "register": {
           "number": "15.2579",
           "grantOfProtection": "2015-08-31",
+          "endOfProtection": "2026-12-31",
           "maxProtectionYears": 25
         },
         "contacts": {
@@ -40187,6 +40200,7 @@
         "register": {
           "number": "26.3237",
           "grantOfProtection": "2026-01-31",
+          "endOfProtection": "2026-12-31",
           "maxProtectionYears": 25
         },
         "contacts": {
@@ -41808,6 +41822,7 @@
         "register": {
           "number": "23.3106",
           "grantOfProtection": "2023-10-31",
+          "endOfProtection": "2026-12-31",
           "maxProtectionYears": 25
         },
         "contacts": {
@@ -43252,6 +43267,7 @@
         "register": {
           "number": "25.3184",
           "grantOfProtection": "2025-02-28",
+          "endOfProtection": "2026-12-31",
           "maxProtectionYears": 25
         },
         "contacts": {
@@ -49594,6 +49610,7 @@
         "register": {
           "number": "26.3300",
           "grantOfProtection": "2026-09-30",
+          "endOfProtection": "2026-12-31",
           "maxProtectionYears": 25
         },
         "contacts": {
@@ -51093,6 +51110,7 @@
         "register": {
           "number": "26.3229",
           "grantOfProtection": "2026-01-31",
+          "endOfProtection": "2026-12-31",
           "maxProtectionYears": 25
         },
         "contacts": {
@@ -53608,13 +53626,17 @@
       },
       "currentlyRelevantDenomination": {
         "denomination": "FRF 1500",
-        "status": "Proposed",
+        "status": "Approved",
         "validFrom": "2026-08-10"
       },
       "denominations": [
         {
           "denomination": "FRF 1500",
           "statusHistory": [
+            {
+              "status": "Approved",
+              "validFrom": "2026-08-10"
+            },
             {
               "status": "Proposed",
               "validFrom": "2026-08-10"
@@ -55754,6 +55776,7 @@
         "register": {
           "number": "26.3226",
           "grantOfProtection": "2026-01-31",
+          "endOfProtection": "2026-12-31",
           "maxProtectionYears": 25
         },
         "contacts": {
@@ -66982,7 +67005,7 @@
       },
       "currentlyRelevantDenomination": {
         "denomination": "Sorra",
-        "status": "Published",
+        "status": "Approved",
         "validFrom": "2026-07-28"
       },
       "denominations": [
@@ -66990,7 +67013,7 @@
           "denomination": "Sorra",
           "statusHistory": [
             {
-              "status": "Published",
+              "status": "Approved",
               "validFrom": "2026-07-28"
             },
             {
@@ -67657,6 +67680,7 @@
         "register": {
           "number": "18.2759",
           "grantOfProtection": "2018-08-31",
+          "endOfProtection": "2026-12-31",
           "maxProtectionYears": 25
         },
         "contacts": {
@@ -69524,6 +69548,7 @@
         "register": {
           "number": "25.3221",
           "grantOfProtection": "2025-11-30",
+          "endOfProtection": "2026-12-31",
           "maxProtectionYears": 25
         },
         "contacts": {
@@ -69757,6 +69782,7 @@
         "register": {
           "number": "11.2307",
           "grantOfProtection": "2011-09-30",
+          "endOfProtection": "2026-12-31",
           "maxProtectionYears": 25
         },
         "contacts": {
@@ -70143,6 +70169,7 @@
         "register": {
           "number": "04.1653",
           "grantOfProtection": "2004-03-31",
+          "endOfProtection": "2026-12-31",
           "maxProtectionYears": 25
         },
         "contacts": {
@@ -74813,6 +74840,7 @@
         "register": {
           "number": "26.3230",
           "grantOfProtection": "2026-01-31",
+          "endOfProtection": "2026-12-31",
           "maxProtectionYears": 25
         },
         "contacts": {
@@ -90921,11 +90949,11 @@
         },
         "contacts": {
           "agent": {
-            "name": "Swiss-Seedservice",
-            "address": "Route de Portalban 40",
+            "name": "Bovard AG",
+            "address": "Optingenstrasse 16",
             "postBox": "",
-            "postalCode": "1567",
-            "city": "Delley",
+            "postalCode": "3013",
+            "city": "Bern",
             "country": "CH"
           }
         }
@@ -91617,6 +91645,7 @@
         "register": {
           "number": "21.2953",
           "grantOfProtection": "2021-12-31",
+          "endOfProtection": "2026-12-31",
           "maxProtectionYears": 25
         },
         "contacts": {
@@ -94258,6 +94287,7 @@
         "register": {
           "number": "10.2239",
           "grantOfProtection": "2010-09-30",
+          "endOfProtection": "2026-12-31",
           "maxProtectionYears": 25
         },
         "contacts": {
@@ -94633,7 +94663,7 @@
       },
       "currentlyRelevantDenomination": {
         "denomination": "HOT03A1",
-        "status": "Published",
+        "status": "Approved",
         "validFrom": "2026-07-24"
       },
       "denominations": [
@@ -94641,7 +94671,7 @@
           "denomination": "HOT03A1",
           "statusHistory": [
             {
-              "status": "Published",
+              "status": "Approved",
               "validFrom": "2026-07-24"
             },
             {
@@ -97920,6 +97950,7 @@
         "register": {
           "number": "22.3023",
           "grantOfProtection": "2022-08-31",
+          "endOfProtection": "2026-12-31",
           "maxProtectionYears": 25
         },
         "contacts": {
@@ -98313,6 +98344,7 @@
         "register": {
           "number": "25.3193",
           "grantOfProtection": "2025-06-30",
+          "endOfProtection": "2026-12-31",
           "maxProtectionYears": 25
         },
         "contacts": {
@@ -104389,12 +104421,11 @@
       "contacts": {
         "owners": [
           {
-            "name": "Berrytech S.R.L.",
-            "address": "Via Piagi 10",
+            "name": "Fall Creek Farm and Nursery, Inc.",
+            "address": "Jasper-Lowell Rd. 39318",
             "postBox": "",
-            "postalCode": "38042",
-            "city": "Baselga di Pine",
-            "country": "IT"
+            "city": "Lowell OR 97452",
+            "country": "US"
           }
         ],
         "breeders": [
@@ -109031,6 +109062,7 @@
         "register": {
           "number": "12.2381",
           "grantOfProtection": "2012-06-30",
+          "endOfProtection": "2026-12-31",
           "maxProtectionYears": 25
         },
         "contacts": {
@@ -109574,6 +109606,7 @@
         "register": {
           "number": "24.3153",
           "grantOfProtection": "2024-06-30",
+          "endOfProtection": "2026-12-31",
           "maxProtectionYears": 25
         },
         "contacts": {
@@ -114348,6 +114381,7 @@
         "register": {
           "number": "26.3233",
           "grantOfProtection": "2026-01-31",
+          "endOfProtection": "2026-12-31",
           "maxProtectionYears": 25
         },
         "contacts": {
@@ -117701,6 +117735,7 @@
         "register": {
           "number": "26.3232",
           "grantOfProtection": "2026-01-31",
+          "endOfProtection": "2026-12-31",
           "maxProtectionYears": 25
         },
         "contacts": {
@@ -120410,6 +120445,7 @@
         "register": {
           "number": "02.1473",
           "grantOfProtection": "2002-06-30",
+          "endOfProtection": "2026-12-31",
           "maxProtectionYears": 30
         },
         "contacts": {
@@ -122773,6 +122809,7 @@
         "register": {
           "number": "03.1614",
           "grantOfProtection": "2003-12-31",
+          "endOfProtection": "2026-12-31",
           "maxProtectionYears": 25
         },
         "contacts": {
@@ -127008,6 +127045,7 @@
         "register": {
           "number": "15.2573",
           "grantOfProtection": "2015-07-31",
+          "endOfProtection": "2026-12-31",
           "maxProtectionYears": 25
         },
         "contacts": {
@@ -127627,6 +127665,7 @@
         "register": {
           "number": "22.2969",
           "grantOfProtection": "2022-02-28",
+          "endOfProtection": "2026-12-31",
           "maxProtectionYears": 25
         },
         "contacts": {
@@ -129745,6 +129784,7 @@
         "register": {
           "number": "25.3212",
           "grantOfProtection": "2025-10-31",
+          "endOfProtection": "2026-12-31",
           "maxProtectionYears": 25
         },
         "contacts": {
@@ -135071,6 +135111,7 @@
         "register": {
           "number": "26.3234",
           "grantOfProtection": "2026-01-31",
+          "endOfProtection": "2026-12-31",
           "maxProtectionYears": 25
         },
         "contacts": {
@@ -137600,6 +137641,7 @@
         "register": {
           "number": "02.1472",
           "grantOfProtection": "2002-06-30",
+          "endOfProtection": "2026-12-31",
           "maxProtectionYears": 30
         },
         "contacts": {
@@ -140666,7 +140708,7 @@
       },
       "currentlyRelevantDenomination": {
         "denomination": "Rosalolam",
-        "status": "Published",
+        "status": "Approved",
         "validFrom": "2026-07-01"
       },
       "denominations": [
@@ -140674,7 +140716,7 @@
           "denomination": "Rosalolam",
           "statusHistory": [
             {
-              "status": "Published",
+              "status": "Approved",
               "validFrom": "2026-07-01"
             },
             {
@@ -145881,11 +145923,11 @@
         },
         "contacts": {
           "agent": {
-            "name": "Swiss-Seedservice",
-            "address": "Route de Portalban 40",
+            "name": "Bovard AG",
+            "address": "Optingenstrasse 16",
             "postBox": "",
-            "postalCode": "1567",
-            "city": "Delley",
+            "postalCode": "3013",
+            "city": "Bern",
             "country": "CH"
           }
         }
@@ -148883,6 +148925,7 @@
         "register": {
           "number": "16.2625",
           "grantOfProtection": "2016-04-30",
+          "endOfProtection": "2026-12-31",
           "maxProtectionYears": 25
         },
         "contacts": {
@@ -163013,7 +163056,7 @@
       },
       "currentlyRelevantDenomination": {
         "denomination": "IVU 533",
-        "status": "Published",
+        "status": "Approved",
         "validFrom": "2026-07-27"
       },
       "denominations": [
@@ -163021,7 +163064,7 @@
           "denomination": "IVU 533",
           "statusHistory": [
             {
-              "status": "Published",
+              "status": "Approved",
               "validFrom": "2026-07-27"
             },
             {
@@ -163184,6 +163227,7 @@
         "register": {
           "number": "19.2795",
           "grantOfProtection": "2019-02-28",
+          "endOfProtection": "2026-12-31",
           "maxProtectionYears": 25
         },
         "contacts": {
@@ -170574,11 +170618,11 @@
         },
         "contacts": {
           "agent": {
-            "name": "Swiss-Seedservice",
-            "address": "Route de Portalban 40",
+            "name": "Bovard AG",
+            "address": "Optingenstrasse 16",
             "postBox": "",
-            "postalCode": "1567",
-            "city": "Delley",
+            "postalCode": "3013",
+            "city": "Bern",
             "country": "CH"
           }
         }
@@ -176717,12 +176761,11 @@
       "contacts": {
         "owners": [
           {
-            "name": "Berrytech S.R.L.",
-            "address": "Via Piagi 10",
+            "name": "Fall Creek Farm and Nursery, Inc.",
+            "address": "Jasper-Lowell Rd. 39318",
             "postBox": "",
-            "postalCode": "38042",
-            "city": "Baselga di Pine",
-            "country": "IT"
+            "city": "Lowell OR 97452",
+            "country": "US"
           }
         ],
         "breeders": [
@@ -180170,6 +180213,7 @@
         "register": {
           "number": "17.2708",
           "grantOfProtection": "2017-10-31",
+          "endOfProtection": "2026-12-31",
           "maxProtectionYears": 25
         },
         "contacts": {
@@ -187194,11 +187238,11 @@
         },
         "contacts": {
           "agent": {
-            "name": "Swiss-Seedservice",
-            "address": "Route de Portalban 40",
+            "name": "Bovard AG",
+            "address": "Optingenstrasse 16",
             "postBox": "",
-            "postalCode": "1567",
-            "city": "Delley",
+            "postalCode": "3013",
+            "city": "Bern",
             "country": "CH"
           }
         }
@@ -190709,6 +190753,7 @@
         "register": {
           "number": "26.3236",
           "grantOfProtection": "2026-01-31",
+          "endOfProtection": "2026-12-31",
           "maxProtectionYears": 25
         },
         "contacts": {
@@ -191155,6 +191200,7 @@
         "register": {
           "number": "16.2628",
           "grantOfProtection": "2016-05-31",
+          "endOfProtection": "2026-12-31",
           "maxProtectionYears": 25
         },
         "contacts": {
@@ -192639,6 +192685,7 @@
         "register": {
           "number": "25.3218",
           "grantOfProtection": "2025-11-30",
+          "endOfProtection": "2026-12-31",
           "maxProtectionYears": 25
         },
         "contacts": {
@@ -197208,6 +197255,7 @@
         "register": {
           "number": "23.3113",
           "grantOfProtection": "2023-10-31",
+          "endOfProtection": "2026-12-31",
           "maxProtectionYears": 25
         },
         "contacts": {
@@ -197808,12 +197856,11 @@
       "contacts": {
         "owners": [
           {
-            "name": "Berrytech S.R.L.",
-            "address": "Via Piagi 10",
+            "name": "Fall Creek Farm and Nursery, Inc.",
+            "address": "Jasper-Lowell Rd. 39318",
             "postBox": "",
-            "postalCode": "38042",
-            "city": "Baselga di Pine",
-            "country": "IT"
+            "city": "Lowell OR 97452",
+            "country": "US"
           }
         ],
         "breeders": [
@@ -201304,7 +201351,7 @@
       },
       "currentlyRelevantDenomination": {
         "denomination": "UEB 55861",
-        "status": "Published",
+        "status": "Approved",
         "validFrom": "2026-07-01"
       },
       "denominations": [
@@ -201312,7 +201359,7 @@
           "denomination": "UEB 55861",
           "statusHistory": [
             {
-              "status": "Published",
+              "status": "Approved",
               "validFrom": "2026-07-01"
             },
             {
@@ -204137,6 +204184,7 @@
         "register": {
           "number": "17.2690",
           "grantOfProtection": "2017-06-30",
+          "endOfProtection": "2026-12-31",
           "maxProtectionYears": 25
         },
         "contacts": {
@@ -204345,7 +204393,7 @@
       },
       "currentlyRelevantDenomination": {
         "denomination": "ABB 138",
-        "status": "Published",
+        "status": "Approved",
         "validFrom": "2026-07-16"
       },
       "denominations": [
@@ -204353,7 +204401,7 @@
           "denomination": "ABB 138",
           "statusHistory": [
             {
-              "status": "Published",
+              "status": "Approved",
               "validFrom": "2026-07-16"
             },
             {
@@ -208753,11 +208801,11 @@
         },
         "contacts": {
           "agent": {
-            "name": "Swiss-Seedservice",
-            "address": "Route de Portalban 40",
+            "name": "Bovard AG",
+            "address": "Optingenstrasse 16",
             "postBox": "",
-            "postalCode": "1567",
-            "city": "Delley",
+            "postalCode": "3013",
+            "city": "Bern",
             "country": "CH"
           }
         }
@@ -209522,11 +209570,11 @@
         },
         "contacts": {
           "agent": {
-            "name": "Swiss-Seedservice",
-            "address": "Route de Portalban 40",
+            "name": "Bovard AG",
+            "address": "Optingenstrasse 16",
             "postBox": "",
-            "postalCode": "1567",
-            "city": "Delley",
+            "postalCode": "3013",
+            "city": "Bern",
             "country": "CH"
           }
         }
@@ -210187,6 +210235,7 @@
         "register": {
           "number": "19.2796",
           "grantOfProtection": "2019-02-28",
+          "endOfProtection": "2026-12-31",
           "maxProtectionYears": 25
         },
         "contacts": {
@@ -211053,7 +211102,7 @@
       },
       "currentlyRelevantDenomination": {
         "denomination": "Merun",
-        "status": "Published",
+        "status": "Approved",
         "validFrom": "2026-07-24"
       },
       "denominations": [
@@ -211061,7 +211110,7 @@
           "denomination": "Merun",
           "statusHistory": [
             {
-              "status": "Published",
+              "status": "Approved",
               "validFrom": "2026-07-24"
             },
             {
@@ -212499,11 +212548,11 @@
         },
         "contacts": {
           "agent": {
-            "name": "Swiss-Seedservice",
-            "address": "Route de Portalban 40",
+            "name": "Bovard AG",
+            "address": "Optingenstrasse 16",
             "postBox": "",
-            "postalCode": "1567",
-            "city": "Delley",
+            "postalCode": "3013",
+            "city": "Bern",
             "country": "CH"
           }
         }
@@ -216196,11 +216245,11 @@
         },
         "contacts": {
           "agent": {
-            "name": "Swiss-Seedservice",
-            "address": "Route de Portalban 40",
+            "name": "Bovard AG",
+            "address": "Optingenstrasse 16",
             "postBox": "",
-            "postalCode": "1567",
-            "city": "Delley",
+            "postalCode": "3013",
+            "city": "Bern",
             "country": "CH"
           }
         }
@@ -217681,10 +217730,15 @@
         }
       ],
       "plantBreedersRight": {
-        "status": "Application",
+        "status": "Registered",
         "request": {
           "number": "25-3673",
           "entryDate": "2025-05-06"
+        },
+        "register": {
+          "number": "26.3302",
+          "grantOfProtection": "2026-11-30",
+          "maxProtectionYears": 25
         },
         "contacts": {
           "agent": {
@@ -219152,6 +219206,7 @@
         "register": {
           "number": "16.2629",
           "grantOfProtection": "2016-05-31",
+          "endOfProtection": "2026-12-31",
           "maxProtectionYears": 25
         },
         "contacts": {
@@ -225069,12 +225124,11 @@
       "contacts": {
         "owners": [
           {
-            "name": "Berrytech S.R.L.",
-            "address": "Via Piagi 10",
+            "name": "Fall Creek Farm and Nursery, Inc.",
+            "address": "Jasper-Lowell Rd. 39318",
             "postBox": "",
-            "postalCode": "38042",
-            "city": "Baselga di Pine",
-            "country": "IT"
+            "city": "Lowell OR 97452",
+            "country": "US"
           }
         ],
         "breeders": [
@@ -225131,6 +225185,7 @@
         "register": {
           "number": "26.3225",
           "grantOfProtection": "2026-01-31",
+          "endOfProtection": "2026-12-31",
           "maxProtectionYears": 25
         },
         "contacts": {
@@ -227032,6 +227087,7 @@
         "register": {
           "number": "18.2763",
           "grantOfProtection": "2018-10-31",
+          "endOfProtection": "2026-12-31",
           "maxProtectionYears": 30
         },
         "contacts": {

@@ -898,6 +898,7 @@
         "register": {
           "number": "22.3005",
           "grantOfProtection": "2022-05-31",
+          "endOfProtection": "2026-12-31",
           "maxProtectionYears": 25
         },
         "contacts": {
@@ -1054,6 +1055,7 @@
         "register": {
           "number": "26.3235",
           "grantOfProtection": "2026-01-31",
+          "endOfProtection": "2026-12-31",
           "maxProtectionYears": 25
         },
         "contacts": {
@@ -1514,7 +1516,7 @@
       },
       "currentlyRelevantDenomination": {
         "denomination": "Lizzie",
-        "status": "Published",
+        "status": "Approved",
         "validFrom": "2026-03-31"
       },
       "denominations": [
@@ -1522,7 +1524,7 @@
           "denomination": "Lizzie",
           "statusHistory": [
             {
-              "status": "Published",
+              "status": "Approved",
               "validFrom": "2026-03-31"
             },
             {
@@ -1533,10 +1535,15 @@
         }
       ],
       "plantBreedersRight": {
-        "status": "Application",
+        "status": "Registered",
         "request": {
           "number": "26-3725",
           "entryDate": "2026-03-24"
+        },
+        "register": {
+          "number": "26.3293",
+          "grantOfProtection": "2026-08-31",
+          "maxProtectionYears": 25
         },
         "contacts": {
           "agent": {
@@ -9470,6 +9477,7 @@
         "register": {
           "number": "03.1609",
           "grantOfProtection": "2003-11-30",
+          "endOfProtection": "2026-12-31",
           "maxProtectionYears": 25
         },
         "contacts": {
@@ -17438,11 +17446,11 @@
         },
         "contacts": {
           "agent": {
-            "name": "Swiss-Seedservice",
-            "address": "Route de Portalban 40",
+            "name": "Bovard AG",
+            "address": "Optingenstrasse 16",
             "postBox": "",
-            "postalCode": "1567",
-            "city": "Delley",
+            "postalCode": "3013",
+            "city": "Bern",
             "country": "CH"
           }
         }
@@ -17503,10 +17511,15 @@
         }
       ],
       "plantBreedersRight": {
-        "status": "Application",
+        "status": "Registered",
         "request": {
           "number": "26-3703",
           "entryDate": "2026-01-22"
+        },
+        "register": {
+          "number": "26.3268",
+          "grantOfProtection": "2026-06-30",
+          "maxProtectionYears": 30
         },
         "contacts": {
           "agent": {
@@ -18380,6 +18393,7 @@
         "register": {
           "number": "26.3241",
           "grantOfProtection": "2026-02-28",
+          "endOfProtection": "2026-12-31",
           "maxProtectionYears": 25
         },
         "contacts": {
@@ -19104,7 +19118,7 @@
         },
         "contacts": {
           "agent": {
-            "name": "Andrea Silvio Mathis Mathis Legalzone Advokatur",
+            "name": "Mathis Legalzone Advokatur Andrea Silvio Mathis",
             "address": "Basteiplatz 7",
             "postBox": "",
             "postalCode": "8001",
@@ -20579,10 +20593,15 @@
         }
       ],
       "plantBreedersRight": {
-        "status": "Application",
+        "status": "Registered",
         "request": {
           "number": "24-3644",
           "entryDate": "2024-11-06"
+        },
+        "register": {
+          "number": "26.3274",
+          "grantOfProtection": "2026-07-31",
+          "maxProtectionYears": 25
         },
         "contacts": {
           "agent": {
@@ -21231,7 +21250,7 @@
       "currentlyRelevantDenomination": {
         "denomination": "UEB 47021",
         "status": "Approved",
-        "validFrom": "2026-01-27"
+        "validFrom": "2026-01-28"
       },
       "denominations": [
         {
@@ -21239,20 +21258,25 @@
           "statusHistory": [
             {
               "status": "Approved",
-              "validFrom": "2026-01-27"
+              "validFrom": "2026-01-28"
             },
             {
               "status": "Proposed",
-              "validFrom": "2026-01-27"
+              "validFrom": "2026-01-28"
             }
           ]
         }
       ],
       "plantBreedersRight": {
-        "status": "Application",
+        "status": "Registered",
         "request": {
           "number": "26-3704",
           "entryDate": "2026-01-27"
+        },
+        "register": {
+          "number": "26.3269",
+          "grantOfProtection": "2026-06-30",
+          "maxProtectionYears": 30
         },
         "contacts": {
           "agent": {
@@ -21584,6 +21608,7 @@
         "register": {
           "number": "26.3227",
           "grantOfProtection": "2026-01-31",
+          "endOfProtection": "2026-12-31",
           "maxProtectionYears": 25
         },
         "contacts": {
@@ -25159,14 +25184,19 @@
         }
       ],
       "plantBreedersRight": {
-        "status": "Application",
+        "status": "Registered",
         "request": {
           "number": "22-3518",
           "entryDate": "2022-05-05"
         },
+        "register": {
+          "number": "26.3279",
+          "grantOfProtection": "2026-08-31",
+          "maxProtectionYears": 25
+        },
         "contacts": {
           "agent": {
-            "name": "Andrea Silvio Mathis Mathis Legalzone Advokatur",
+            "name": "Mathis Legalzone Advokatur Andrea Silvio Mathis",
             "address": "Basteiplatz 7",
             "postBox": "",
             "postalCode": "8001",
@@ -26884,6 +26914,7 @@
         "register": {
           "number": "12.2396",
           "grantOfProtection": "2012-12-31",
+          "endOfProtection": "2026-12-31",
           "maxProtectionYears": 25
         },
         "contacts": {
@@ -28664,6 +28695,81 @@
       }
     },
     {
+      "id": "1df1ea1b-df94-4399-8493-c220f3e06f79",
+      "dossierStatus": "Finalized",
+      "breedersReference": "ksg 19 a",
+      "breedingCountry": "DE",
+      "tradeNames": [
+        "Kir Rio"
+      ],
+      "cropCategory": "Fruit and berries",
+      "botanicalInformation": {
+        "family": "Rosaceae",
+        "genus": "Prunus L.",
+        "species": "Prunus avium (L.) L.",
+        "upovCode": "PRUNU_AVI"
+      },
+      "currentlyRelevantDenomination": {
+        "denomination": "KSG 19 A",
+        "status": "Approved",
+        "validFrom": "2026-06-08"
+      },
+      "denominations": [
+        {
+          "denomination": "KSG 19 A",
+          "statusHistory": [
+            {
+              "status": "Approved",
+              "validFrom": "2026-06-08"
+            },
+            {
+              "status": "Proposed",
+              "validFrom": "2026-06-08"
+            }
+          ]
+        }
+      ],
+      "plantBreedersRight": {
+        "status": "Application",
+        "request": {
+          "number": "26-3735",
+          "entryDate": "2026-06-09"
+        },
+        "contacts": {
+          "agent": {
+            "name": "Kirker \u0026 Cie SA",
+            "address": "Rue de Gen\u00E8ve 122",
+            "postBox": "Case postale 153",
+            "postalCode": "1226",
+            "city": "Th\u00F4nex",
+            "country": "CH"
+          }
+        }
+      },
+      "contacts": {
+        "owners": [
+          {
+            "name": "Lizenzen f\u00FCr Fr\u00FCchte und Pflanzen GmbH",
+            "address": "Wolkener Weg 1",
+            "postBox": "",
+            "postalCode": "56220",
+            "city": "Bassenheim",
+            "country": "DE"
+          }
+        ],
+        "breeders": [
+          {
+            "name": "Hilmar Gr\u00E4b Lizenzen f\u00FCr Fr\u00FCchte und Pflanzen GmbH",
+            "address": "Wolkener Weg 1",
+            "postBox": "",
+            "postalCode": "56220",
+            "city": "Bassenheim",
+            "country": "DE"
+          }
+        ]
+      }
+    },
+    {
       "id": "1e389951-c84a-0587-579b-26c8b6923691",
       "dossierStatus": "InProgress",
       "breedingCountry": "DE",
@@ -29201,10 +29307,15 @@
         }
       ],
       "plantBreedersRight": {
-        "status": "Application",
+        "status": "Registered",
         "request": {
           "number": "25-3674",
           "entryDate": "2025-05-06"
+        },
+        "register": {
+          "number": "26.3303",
+          "grantOfProtection": "2026-11-30",
+          "maxProtectionYears": 25
         },
         "contacts": {
           "agent": {
@@ -35378,6 +35489,78 @@
       }
     },
     {
+      "id": "24af210f-2eb8-4c49-b252-e3870d8f60bd",
+      "dossierStatus": "Finalized",
+      "breedersReference": "19-161-08",
+      "breedingCountry": "NL",
+      "cropCategory": "Fruit and berries",
+      "botanicalInformation": {
+        "family": "Rosaceae",
+        "genus": "Fragaria L.",
+        "species": "Fragaria xananassa Duchesne ex Rozier",
+        "upovCode": "FRAGA_ANA"
+      },
+      "currentlyRelevantDenomination": {
+        "denomination": "Ferosa",
+        "status": "Approved",
+        "validFrom": "2026-07-13"
+      },
+      "denominations": [
+        {
+          "denomination": "Ferosa",
+          "statusHistory": [
+            {
+              "status": "Approved",
+              "validFrom": "2026-07-13"
+            },
+            {
+              "status": "Proposed",
+              "validFrom": "2026-07-13"
+            }
+          ]
+        }
+      ],
+      "plantBreedersRight": {
+        "status": "Application",
+        "request": {
+          "number": "26-3738",
+          "entryDate": "2026-07-07"
+        },
+        "contacts": {
+          "agent": {
+            "name": "Bovard AG",
+            "address": "Optingenstrasse 16",
+            "postBox": "",
+            "postalCode": "3013",
+            "city": "Bern",
+            "country": "CH"
+          }
+        }
+      },
+      "contacts": {
+        "owners": [
+          {
+            "name": "Flevo Berry Holding B.V.",
+            "address": "Enserweg 23",
+            "postBox": "",
+            "postalCode": "8307 PK",
+            "city": "Ens",
+            "country": "NL"
+          }
+        ],
+        "breeders": [
+          {
+            "name": "Flevo Berry Holding B.V.",
+            "address": "Enserweg 23",
+            "postBox": "",
+            "postalCode": "8307 PK",
+            "city": "Ens",
+            "country": "NL"
+          }
+        ]
+      }
+    },
+    {
       "id": "24c72213-2351-d69c-dfae-0c6c51b6d679",
       "dossierStatus": "InProgress",
       "breedingCountry": "CH",
@@ -36967,6 +37150,7 @@
         "register": {
           "number": "15.2591",
           "grantOfProtection": "2015-10-31",
+          "endOfProtection": "2026-12-31",
           "maxProtectionYears": 25
         },
         "contacts": {
@@ -37328,13 +37512,17 @@
       },
       "currentlyRelevantDenomination": {
         "denomination": "Ferris",
-        "status": "Proposed",
+        "status": "Approved",
         "validFrom": "2026-04-15"
       },
       "denominations": [
         {
           "denomination": "Ferris",
           "statusHistory": [
+            {
+              "status": "Approved",
+              "validFrom": "2026-04-15"
+            },
             {
               "status": "Proposed",
               "validFrom": "2026-04-15"
@@ -37350,11 +37538,11 @@
         },
         "contacts": {
           "agent": {
-            "name": "Swiss-Seedservice",
-            "address": "Route de Portalban 40",
+            "name": "Bovard AG",
+            "address": "Optingenstrasse 16",
             "postBox": "",
-            "postalCode": "1567",
-            "city": "Delley",
+            "postalCode": "3013",
+            "city": "Bern",
             "country": "CH"
           }
         }
@@ -38357,6 +38545,7 @@
         "register": {
           "number": "15.2579",
           "grantOfProtection": "2015-08-31",
+          "endOfProtection": "2026-12-31",
           "maxProtectionYears": 25
         },
         "contacts": {
@@ -39849,10 +40038,15 @@
         }
       ],
       "plantBreedersRight": {
-        "status": "Application",
+        "status": "Registered",
         "request": {
           "number": "23-3607",
           "entryDate": "2023-11-17"
+        },
+        "register": {
+          "number": "26.3264",
+          "grantOfProtection": "2026-06-30",
+          "maxProtectionYears": 30
         },
         "contacts": {
           "agent": {
@@ -40006,6 +40200,7 @@
         "register": {
           "number": "26.3237",
           "grantOfProtection": "2026-01-31",
+          "endOfProtection": "2026-12-31",
           "maxProtectionYears": 25
         },
         "contacts": {
@@ -41627,6 +41822,7 @@
         "register": {
           "number": "23.3106",
           "grantOfProtection": "2023-10-31",
+          "endOfProtection": "2026-12-31",
           "maxProtectionYears": 25
         },
         "contacts": {
@@ -43071,6 +43267,7 @@
         "register": {
           "number": "25.3184",
           "grantOfProtection": "2025-02-28",
+          "endOfProtection": "2026-12-31",
           "maxProtectionYears": 25
         },
         "contacts": {
@@ -44770,7 +44967,7 @@
       },
       "currentlyRelevantDenomination": {
         "denomination": "Aimee",
-        "status": "Published",
+        "status": "Approved",
         "validFrom": "2026-03-31"
       },
       "denominations": [
@@ -44778,7 +44975,7 @@
           "denomination": "Aimee",
           "statusHistory": [
             {
-              "status": "Published",
+              "status": "Approved",
               "validFrom": "2026-03-31"
             },
             {
@@ -44789,10 +44986,15 @@
         }
       ],
       "plantBreedersRight": {
-        "status": "Application",
+        "status": "Registered",
         "request": {
           "number": "26-3718",
           "entryDate": "2026-03-19"
+        },
+        "register": {
+          "number": "26.3286",
+          "grantOfProtection": "2026-08-31",
+          "maxProtectionYears": 25
         },
         "contacts": {
           "agent": {
@@ -45793,14 +45995,19 @@
         }
       ],
       "plantBreedersRight": {
-        "status": "Application",
+        "status": "Registered",
         "request": {
           "number": "22-3519",
           "entryDate": "2022-05-05"
         },
+        "register": {
+          "number": "26.3280",
+          "grantOfProtection": "2026-08-31",
+          "maxProtectionYears": 25
+        },
         "contacts": {
           "agent": {
-            "name": "Andrea Silvio Mathis Mathis Legalzone Advokatur",
+            "name": "Mathis Legalzone Advokatur Andrea Silvio Mathis",
             "address": "Basteiplatz 7",
             "postBox": "",
             "postalCode": "8001",
@@ -48387,11 +48594,11 @@
         },
         "contacts": {
           "agent": {
-            "name": "Swiss-Seedservice",
-            "address": "Route de Portalban 40",
+            "name": "Vossius \u0026 Partner",
+            "address": "Hirschg\u00E4sslein 11",
             "postBox": "",
-            "postalCode": "1567",
-            "city": "Delley",
+            "postalCode": "4010",
+            "city": "Basel",
             "country": "CH"
           }
         }
@@ -49158,11 +49365,11 @@
         },
         "contacts": {
           "agent": {
-            "name": "Swiss-Seedservice",
-            "address": "Route de Portalban 40",
+            "name": "Vossius \u0026 Partner",
+            "address": "Hirschg\u00E4sslein 11",
             "postBox": "",
-            "postalCode": "1567",
-            "city": "Delley",
+            "postalCode": "4010",
+            "city": "Basel",
             "country": "CH"
           }
         }
@@ -49395,10 +49602,16 @@
         }
       ],
       "plantBreedersRight": {
-        "status": "Application",
+        "status": "Registered",
         "request": {
           "number": "23-3590",
           "entryDate": "2023-08-21"
+        },
+        "register": {
+          "number": "26.3300",
+          "grantOfProtection": "2026-09-30",
+          "endOfProtection": "2026-12-31",
+          "maxProtectionYears": 25
         },
         "contacts": {
           "agent": {
@@ -50897,6 +51110,7 @@
         "register": {
           "number": "26.3229",
           "grantOfProtection": "2026-01-31",
+          "endOfProtection": "2026-12-31",
           "maxProtectionYears": 25
         },
         "contacts": {
@@ -51041,7 +51255,7 @@
       },
       "currentlyRelevantDenomination": {
         "denomination": "Fonia",
-        "status": "Published",
+        "status": "Approved",
         "validFrom": "2026-03-31"
       },
       "denominations": [
@@ -51049,7 +51263,7 @@
           "denomination": "Fonia",
           "statusHistory": [
             {
-              "status": "Published",
+              "status": "Approved",
               "validFrom": "2026-03-31"
             },
             {
@@ -51060,10 +51274,15 @@
         }
       ],
       "plantBreedersRight": {
-        "status": "Application",
+        "status": "Registered",
         "request": {
           "number": "26-3729",
           "entryDate": "2026-03-24"
+        },
+        "register": {
+          "number": "26.3297",
+          "grantOfProtection": "2026-08-31",
+          "maxProtectionYears": 25
         },
         "contacts": {
           "agent": {
@@ -51385,11 +51604,11 @@
         },
         "contacts": {
           "agent": {
-            "name": "Micheli \u0026 Cie SA",
-            "address": "Rue de Gen\u00E8ve 122",
+            "name": "E. Blum \u0026 Co. AG",
+            "address": "Hofwiesenstrasse 349",
             "postBox": "",
-            "postalCode": "1226",
-            "city": "Th\u00F4nex",
+            "postalCode": "8050",
+            "city": "Z\u00FCrich",
             "country": "CH"
           }
         }
@@ -51451,7 +51670,7 @@
       },
       "currentlyRelevantDenomination": {
         "denomination": "Libra",
-        "status": "Published",
+        "status": "Approved",
         "validFrom": "2026-03-31"
       },
       "denominations": [
@@ -51459,7 +51678,7 @@
           "denomination": "Libra",
           "statusHistory": [
             {
-              "status": "Published",
+              "status": "Approved",
               "validFrom": "2026-03-31"
             },
             {
@@ -51470,10 +51689,15 @@
         }
       ],
       "plantBreedersRight": {
-        "status": "Application",
+        "status": "Registered",
         "request": {
           "number": "26-3719",
           "entryDate": "2026-03-19"
+        },
+        "register": {
+          "number": "26.3287",
+          "grantOfProtection": "2026-08-31",
+          "maxProtectionYears": 25
         },
         "contacts": {
           "agent": {
@@ -52845,11 +53069,11 @@
         },
         "contacts": {
           "agent": {
-            "name": "Swiss-Seedservice",
-            "address": "Route de Portalban 40",
+            "name": "Vossius \u0026 Partner",
+            "address": "Hirschg\u00E4sslein 11",
             "postBox": "",
-            "postalCode": "1567",
-            "city": "Delley",
+            "postalCode": "4010",
+            "city": "Basel",
             "country": "CH"
           }
         }
@@ -53384,6 +53608,78 @@
             "address": "",
             "postBox": "",
             "country": "CH"
+          }
+        ]
+      }
+    },
+    {
+      "id": "39f32dbb-691c-459f-909d-b1065761c1ea",
+      "dossierStatus": "Finalized",
+      "breedersReference": "FRF 2001.1500",
+      "breedingCountry": "IT",
+      "cropCategory": "Fruit and berries",
+      "botanicalInformation": {
+        "family": "Rosaceae",
+        "genus": "Prunus L.",
+        "species": "Prunus persica (L.) Batsch",
+        "upovCode": "PRUNU_PER"
+      },
+      "currentlyRelevantDenomination": {
+        "denomination": "FRF 1500",
+        "status": "Approved",
+        "validFrom": "2026-08-10"
+      },
+      "denominations": [
+        {
+          "denomination": "FRF 1500",
+          "statusHistory": [
+            {
+              "status": "Approved",
+              "validFrom": "2026-08-10"
+            },
+            {
+              "status": "Proposed",
+              "validFrom": "2026-08-10"
+            }
+          ]
+        }
+      ],
+      "plantBreedersRight": {
+        "status": "Application",
+        "request": {
+          "number": "26-3741",
+          "entryDate": "2026-07-20"
+        },
+        "contacts": {
+          "agent": {
+            "name": "H\u00E4berli Fruchtpflanzen AG",
+            "address": "Stocken",
+            "postBox": "",
+            "postalCode": "9315",
+            "city": "Neukirch-Egnach",
+            "country": "CH"
+          }
+        }
+      },
+      "contacts": {
+        "owners": [
+          {
+            "name": "CREA",
+            "address": "Via della Naviecella 2/4",
+            "postBox": "",
+            "postalCode": "00184",
+            "city": "Roma (RM)",
+            "country": "IT"
+          }
+        ],
+        "breeders": [
+          {
+            "name": "CREA",
+            "address": "Via della Naviecella 2/4",
+            "postBox": "",
+            "postalCode": "00184",
+            "city": "Roma (RM)",
+            "country": "IT"
           }
         ]
       }
@@ -55072,11 +55368,11 @@
         },
         "contacts": {
           "agent": {
-            "name": "Micheli \u0026 Cie SA",
-            "address": "Rue de Gen\u00E8ve 122",
+            "name": "E. Blum \u0026 Co. AG",
+            "address": "Hofwiesenstrasse 349",
             "postBox": "",
-            "postalCode": "1226",
-            "city": "Th\u00F4nex",
+            "postalCode": "8050",
+            "city": "Z\u00FCrich",
             "country": "CH"
           }
         }
@@ -55480,6 +55776,7 @@
         "register": {
           "number": "26.3226",
           "grantOfProtection": "2026-01-31",
+          "endOfProtection": "2026-12-31",
           "maxProtectionYears": 25
         },
         "contacts": {
@@ -56166,13 +56463,17 @@
       },
       "currentlyRelevantDenomination": {
         "denomination": "8S5505",
-        "status": "Proposed",
+        "status": "Approved",
         "validFrom": "2026-02-17"
       },
       "denominations": [
         {
           "denomination": "8S5505",
           "statusHistory": [
+            {
+              "status": "Approved",
+              "validFrom": "2026-02-17"
+            },
             {
               "status": "Proposed",
               "validFrom": "2026-02-17"
@@ -59854,13 +60155,17 @@
       },
       "currentlyRelevantDenomination": {
         "denomination": "Isadora",
-        "status": "Proposed",
+        "status": "Approved",
         "validFrom": "2021-04-16"
       },
       "denominations": [
         {
           "denomination": "Isadora",
           "statusHistory": [
+            {
+              "status": "Approved",
+              "validFrom": "2021-04-16"
+            },
             {
               "status": "Proposed",
               "validFrom": "2021-04-16"
@@ -59869,10 +60174,15 @@
         }
       ],
       "plantBreedersRight": {
-        "status": "Application",
+        "status": "Registered",
         "request": {
           "number": "21-3434",
           "entryDate": "2021-04-19"
+        },
+        "register": {
+          "number": "26.3262",
+          "grantOfProtection": "2026-06-30",
+          "maxProtectionYears": 30
         },
         "contacts": {
           "agent": {
@@ -60286,7 +60596,7 @@
         },
         "contacts": {
           "agent": {
-            "name": "Andrea Silvio Mathis Mathis Legalzone Advokatur",
+            "name": "Mathis Legalzone Advokatur Andrea Silvio Mathis",
             "address": "Basteiplatz 7",
             "postBox": "",
             "postalCode": "8001",
@@ -62896,14 +63206,19 @@
         }
       ],
       "plantBreedersRight": {
-        "status": "Application",
+        "status": "Registered",
         "request": {
           "number": "23-3606",
           "entryDate": "2023-11-13"
         },
+        "register": {
+          "number": "26.3282",
+          "grantOfProtection": "2026-08-31",
+          "maxProtectionYears": 25
+        },
         "contacts": {
           "agent": {
-            "name": "Andrea Silvio Mathis Mathis Legalzone Advokatur",
+            "name": "Mathis Legalzone Advokatur Andrea Silvio Mathis",
             "address": "Basteiplatz 7",
             "postBox": "",
             "postalCode": "8001",
@@ -64832,11 +65147,11 @@
         },
         "contacts": {
           "agent": {
-            "name": "Micheli \u0026 Cie SA",
-            "address": "Rue de Gen\u00E8ve 122",
+            "name": "E. Blum \u0026 Co. AG",
+            "address": "Hofwiesenstrasse 349",
             "postBox": "",
-            "postalCode": "1226",
-            "city": "Th\u00F4nex",
+            "postalCode": "8050",
+            "city": "Z\u00FCrich",
             "country": "CH"
           }
         }
@@ -65959,12 +66274,12 @@
       "contacts": {
         "owners": [
           {
-            "name": "Proprietary Fruits Varieties (Contracts), LLC",
-            "address": "6920 S Cimarron Rd, Ste 100",
+            "name": "Comercial ALFA Ltda.",
+            "address": "Longitudinal Sur, Km 174,",
             "postBox": "",
-            "postalCode": "NV 89113",
-            "city": "Las Vegas",
-            "country": "US"
+            "postalCode": "3340000",
+            "city": "Teno, Curico",
+            "country": "CL"
           }
         ],
         "breeders": [
@@ -66678,6 +66993,85 @@
       }
     },
     {
+      "id": "4a31c5c7-6781-4e56-8e1e-dd2b6d327719",
+      "dossierStatus": "Finalized",
+      "breedersReference": "08TC066.1",
+      "breedingCountry": "CH",
+      "cropCategory": "Agricultural Crops",
+      "botanicalInformation": {
+        "family": "Poaceae",
+        "genus": "xTriticosecale Wittm. ex A. Camus",
+        "upovCode": "TRITL"
+      },
+      "currentlyRelevantDenomination": {
+        "denomination": "Sorra",
+        "status": "Approved",
+        "validFrom": "2026-07-28"
+      },
+      "denominations": [
+        {
+          "denomination": "Sorra",
+          "statusHistory": [
+            {
+              "status": "Approved",
+              "validFrom": "2026-07-28"
+            },
+            {
+              "status": "Proposed",
+              "validFrom": "2026-07-28"
+            }
+          ]
+        }
+      ],
+      "plantBreedersRight": {
+        "status": "Application",
+        "request": {
+          "number": "26-3743",
+          "entryDate": "2026-07-28"
+        },
+        "contacts": {
+          "agent": {
+            "name": "Getreidez\u00FCchtung Peter Kunz",
+            "address": "Seestrasse 6",
+            "postBox": "",
+            "postalCode": "8714",
+            "city": "Feldbach",
+            "country": "CH"
+          }
+        }
+      },
+      "contacts": {
+        "owners": [
+          {
+            "name": "Agroscope",
+            "address": "Route de Duillier 50",
+            "postBox": "Postfach 1012",
+            "postalCode": "1260",
+            "city": "Nyon",
+            "country": "CH"
+          },
+          {
+            "name": "Getreidez\u00FCchtung Peter Kunz",
+            "address": "Seestrasse 6",
+            "postBox": "",
+            "postalCode": "8714",
+            "city": "Feldbach",
+            "country": "CH"
+          }
+        ],
+        "breeders": [
+          {
+            "name": "Getreidez\u00FCchtung Peter Kunz",
+            "address": "Seestrasse 6",
+            "postBox": "",
+            "postalCode": "8714",
+            "city": "Feldbach",
+            "country": "CH"
+          }
+        ]
+      }
+    },
+    {
       "id": "4a4b1d70-d5bf-3779-bf27-208255459c9d",
       "dossierStatus": "Finalized",
       "breedingCountry": "DE",
@@ -67286,6 +67680,7 @@
         "register": {
           "number": "18.2759",
           "grantOfProtection": "2018-08-31",
+          "endOfProtection": "2026-12-31",
           "maxProtectionYears": 25
         },
         "contacts": {
@@ -67516,10 +67911,15 @@
         }
       ],
       "plantBreedersRight": {
-        "status": "Application",
+        "status": "Registered",
         "request": {
           "number": "25-3700",
           "entryDate": "2025-12-19"
+        },
+        "register": {
+          "number": "26.3265",
+          "grantOfProtection": "2026-06-30",
+          "maxProtectionYears": 30
         },
         "contacts": {
           "agent": {
@@ -69148,6 +69548,7 @@
         "register": {
           "number": "25.3221",
           "grantOfProtection": "2025-11-30",
+          "endOfProtection": "2026-12-31",
           "maxProtectionYears": 25
         },
         "contacts": {
@@ -69381,6 +69782,7 @@
         "register": {
           "number": "11.2307",
           "grantOfProtection": "2011-09-30",
+          "endOfProtection": "2026-12-31",
           "maxProtectionYears": 25
         },
         "contacts": {
@@ -69767,6 +70169,7 @@
         "register": {
           "number": "04.1653",
           "grantOfProtection": "2004-03-31",
+          "endOfProtection": "2026-12-31",
           "maxProtectionYears": 25
         },
         "contacts": {
@@ -70166,11 +70569,11 @@
         },
         "contacts": {
           "agent": {
-            "name": "Swiss-Seedservice",
-            "address": "Route de Portalban 40",
+            "name": "Vossius \u0026 Partner",
+            "address": "Hirschg\u00E4sslein 11",
             "postBox": "",
-            "postalCode": "1567",
-            "city": "Delley",
+            "postalCode": "4010",
+            "city": "Basel",
             "country": "CH"
           }
         }
@@ -72434,7 +72837,7 @@
         },
         "contacts": {
           "agent": {
-            "name": "Andrea Silvio Mathis Mathis Legalzone Advokatur",
+            "name": "Mathis Legalzone Advokatur Andrea Silvio Mathis",
             "address": "Basteiplatz 7",
             "postBox": "",
             "postalCode": "8001",
@@ -72959,7 +73362,7 @@
       "currentlyRelevantDenomination": {
         "denomination": "Siram\u00E9",
         "status": "Approved",
-        "validFrom": "2025-12-17"
+        "validFrom": "2026-04-30"
       },
       "denominations": [
         {
@@ -72967,7 +73370,11 @@
           "statusHistory": [
             {
               "status": "Approved",
-              "validFrom": "2025-12-17"
+              "validFrom": "2026-04-30"
+            },
+            {
+              "status": "Published",
+              "validFrom": "2026-01-31"
             },
             {
               "status": "Proposed",
@@ -74433,6 +74840,7 @@
         "register": {
           "number": "26.3230",
           "grantOfProtection": "2026-01-31",
+          "endOfProtection": "2026-12-31",
           "maxProtectionYears": 25
         },
         "contacts": {
@@ -79003,7 +79411,7 @@
       },
       "currentlyRelevantDenomination": {
         "denomination": "Aisha",
-        "status": "Published",
+        "status": "Approved",
         "validFrom": "2026-03-31"
       },
       "denominations": [
@@ -79011,7 +79419,7 @@
           "denomination": "Aisha",
           "statusHistory": [
             {
-              "status": "Published",
+              "status": "Approved",
               "validFrom": "2026-03-31"
             },
             {
@@ -79022,10 +79430,15 @@
         }
       ],
       "plantBreedersRight": {
-        "status": "Application",
+        "status": "Registered",
         "request": {
           "number": "26-3728",
           "entryDate": "2026-03-24"
+        },
+        "register": {
+          "number": "26.3296",
+          "grantOfProtection": "2026-08-31",
+          "maxProtectionYears": 25
         },
         "contacts": {
           "agent": {
@@ -79247,13 +79660,17 @@
       },
       "currentlyRelevantDenomination": {
         "denomination": "Grovine",
-        "status": "Proposed",
+        "status": "Approved",
         "validFrom": "2026-02-03"
       },
       "denominations": [
         {
           "denomination": "Grovine",
           "statusHistory": [
+            {
+              "status": "Approved",
+              "validFrom": "2026-02-03"
+            },
             {
               "status": "Proposed",
               "validFrom": "2026-02-03"
@@ -81085,12 +81502,12 @@
       "contacts": {
         "owners": [
           {
-            "name": "Proprietary Fruits Varieties (Contracts), LLC",
-            "address": "6920 S Cimarron Rd, Ste 100",
+            "name": "Comercial ALFA Ltda.",
+            "address": "Longitudinal Sur, Km 174,",
             "postBox": "",
-            "postalCode": "NV 89113",
-            "city": "Las Vegas",
-            "country": "US"
+            "postalCode": "3340000",
+            "city": "Teno, Curico",
+            "country": "CL"
           }
         ],
         "breeders": [
@@ -82600,7 +83017,7 @@
     },
     {
       "id": "5d55d807-f22c-46a5-3339-9ee0ff333519",
-      "dossierStatus": "InProgress",
+      "dossierStatus": "Finalized",
       "breedingCountry": "IT",
       "cropCategory": "Fruit and berries",
       "botanicalInformation": {
@@ -82630,10 +83047,15 @@
         }
       ],
       "plantBreedersRight": {
-        "status": "Application",
+        "status": "Registered",
         "request": {
           "number": "15-3006",
           "entryDate": "2015-05-27"
+        },
+        "register": {
+          "number": "26.3272",
+          "grantOfProtection": "2026-07-31",
+          "maxProtectionYears": 30
         },
         "contacts": {
           "agent": {
@@ -83442,7 +83864,7 @@
         }
       ],
       "plantBreedersRight": {
-        "status": "Application",
+        "status": "Withdrawn",
         "request": {
           "number": "25-3684",
           "entryDate": "2025-07-09"
@@ -84650,7 +85072,7 @@
         },
         "contacts": {
           "agent": {
-            "name": "Andrea Silvio Mathis Mathis Legalzone Advokatur",
+            "name": "Mathis Legalzone Advokatur Andrea Silvio Mathis",
             "address": "Basteiplatz 7",
             "postBox": "",
             "postalCode": "8001",
@@ -89844,10 +90266,15 @@
         }
       ],
       "plantBreedersRight": {
-        "status": "Application",
+        "status": "Registered",
         "request": {
           "number": "21-3491",
           "entryDate": "2021-11-12"
+        },
+        "register": {
+          "number": "26.3273",
+          "grantOfProtection": "2026-07-31",
+          "maxProtectionYears": 25
         },
         "contacts": {
           "agent": {
@@ -90522,11 +90949,11 @@
         },
         "contacts": {
           "agent": {
-            "name": "Swiss-Seedservice",
-            "address": "Route de Portalban 40",
+            "name": "Bovard AG",
+            "address": "Optingenstrasse 16",
             "postBox": "",
-            "postalCode": "1567",
-            "city": "Delley",
+            "postalCode": "3013",
+            "city": "Bern",
             "country": "CH"
           }
         }
@@ -91218,6 +91645,7 @@
         "register": {
           "number": "21.2953",
           "grantOfProtection": "2021-12-31",
+          "endOfProtection": "2026-12-31",
           "maxProtectionYears": 25
         },
         "contacts": {
@@ -93859,6 +94287,7 @@
         "register": {
           "number": "10.2239",
           "grantOfProtection": "2010-09-30",
+          "endOfProtection": "2026-12-31",
           "maxProtectionYears": 25
         },
         "contacts": {
@@ -94216,6 +94645,102 @@
             "postalCode": "8501 XG",
             "city": "Joure",
             "country": "NL"
+          }
+        ]
+      }
+    },
+    {
+      "id": "6a37ef4b-83fb-472d-a540-971ac3308b3f",
+      "dossierStatus": "Finalized",
+      "breedersReference": "P15F032A003",
+      "breedingCountry": "ES",
+      "cropCategory": "Fruit and berries",
+      "botanicalInformation": {
+        "family": "Rosaceae",
+        "genus": "Malus Mill.",
+        "species": "Malus domestica (Suckow) Borkh.",
+        "upovCode": "MALUS_DOM"
+      },
+      "currentlyRelevantDenomination": {
+        "denomination": "HOT03A1",
+        "status": "Approved",
+        "validFrom": "2026-07-24"
+      },
+      "denominations": [
+        {
+          "denomination": "HOT03A1",
+          "statusHistory": [
+            {
+              "status": "Approved",
+              "validFrom": "2026-07-24"
+            },
+            {
+              "status": "Proposed",
+              "validFrom": "2026-07-24"
+            }
+          ]
+        }
+      ],
+      "plantBreedersRight": {
+        "status": "Application",
+        "request": {
+          "number": "26-3742",
+          "entryDate": "2026-07-27"
+        },
+        "contacts": {
+          "agent": {
+            "name": "Bovard AG",
+            "address": "Optingenstrasse 16",
+            "postBox": "",
+            "postalCode": "3013",
+            "city": "Bern",
+            "country": "CH"
+          }
+        }
+      },
+      "contacts": {
+        "owners": [
+          {
+            "name": "Fruit Futur A.I.E.",
+            "address": "Corregidor Escofet 64",
+            "postBox": "",
+            "postalCode": "25005",
+            "city": "Lleida",
+            "country": "ES"
+          },
+          {
+            "name": "IRTA - Institut de Recerca Tecnologia Agroalimentaries",
+            "address": "Torre Marimon, Caldes de Montbui 08140",
+            "postBox": "",
+            "postalCode": "8007",
+            "city": "Barcelona",
+            "country": "ES"
+          },
+          {
+            "name": "New Zealand Institute",
+            "address": "Tuhiraki, Ellesmere Junction Road 19",
+            "postBox": "",
+            "postalCode": "7608",
+            "city": "Lincoln",
+            "country": "NZ"
+          }
+        ],
+        "breeders": [
+          {
+            "name": "Joan Bonany",
+            "address": "Parc de Garden - Edifici Fruitcentra",
+            "postBox": "",
+            "postalCode": "25003",
+            "city": "Lleida",
+            "country": "ES"
+          },
+          {
+            "name": "Richard Keith Volz",
+            "address": "Cnr Crosses and St George\u0027s Roads",
+            "postBox": "",
+            "postalCode": "4130",
+            "city": "Havelock North",
+            "country": "NZ"
           }
         ]
       }
@@ -95295,11 +95820,11 @@
         },
         "contacts": {
           "agent": {
-            "name": "Swiss-Seedservice",
-            "address": "Route de Portalban 40",
+            "name": "Vossius \u0026 Partner",
+            "address": "Hirschg\u00E4sslein 11",
             "postBox": "",
-            "postalCode": "1567",
-            "city": "Delley",
+            "postalCode": "4010",
+            "city": "Basel",
             "country": "CH"
           }
         }
@@ -97425,6 +97950,7 @@
         "register": {
           "number": "22.3023",
           "grantOfProtection": "2022-08-31",
+          "endOfProtection": "2026-12-31",
           "maxProtectionYears": 25
         },
         "contacts": {
@@ -97818,6 +98344,7 @@
         "register": {
           "number": "25.3193",
           "grantOfProtection": "2025-06-30",
+          "endOfProtection": "2026-12-31",
           "maxProtectionYears": 25
         },
         "contacts": {
@@ -99972,10 +100499,15 @@
         }
       ],
       "plantBreedersRight": {
-        "status": "Application",
+        "status": "Registered",
         "request": {
           "number": "25-3663",
           "entryDate": "2025-04-10"
+        },
+        "register": {
+          "number": "26.3277",
+          "grantOfProtection": "2026-07-31",
+          "maxProtectionYears": 25
         },
         "contacts": {
           "agent": {
@@ -102131,10 +102663,15 @@
         }
       ],
       "plantBreedersRight": {
-        "status": "Application",
+        "status": "Registered",
         "request": {
           "number": "25-3701",
           "entryDate": "2025-12-19"
+        },
+        "register": {
+          "number": "26.3266",
+          "grantOfProtection": "2026-06-30",
+          "maxProtectionYears": 30
         },
         "contacts": {
           "agent": {
@@ -102800,10 +103337,15 @@
         }
       ],
       "plantBreedersRight": {
-        "status": "Application",
+        "status": "Registered",
         "request": {
           "number": "24-3618",
           "entryDate": "2024-04-02"
+        },
+        "register": {
+          "number": "26.3301",
+          "grantOfProtection": "2026-09-30",
+          "maxProtectionYears": 30
         },
         "contacts": {
           "agent": {
@@ -103681,13 +104223,17 @@
       },
       "currentlyRelevantDenomination": {
         "denomination": "KLEPZ 25942",
-        "status": "Proposed",
+        "status": "Approved",
         "validFrom": "2026-05-26"
       },
       "denominations": [
         {
           "denomination": "KLEPZ 25942",
           "statusHistory": [
+            {
+              "status": "Approved",
+              "validFrom": "2026-05-26"
+            },
             {
               "status": "Proposed",
               "validFrom": "2026-05-26"
@@ -103875,12 +104421,11 @@
       "contacts": {
         "owners": [
           {
-            "name": "Berrytech S.R.L.",
-            "address": "Via Piagi 10",
+            "name": "Fall Creek Farm and Nursery, Inc.",
+            "address": "Jasper-Lowell Rd. 39318",
             "postBox": "",
-            "postalCode": "38042",
-            "city": "Baselga di Pine",
-            "country": "IT"
+            "city": "Lowell OR 97452",
+            "country": "US"
           }
         ],
         "breeders": [
@@ -107268,11 +107813,11 @@
         },
         "contacts": {
           "agent": {
-            "name": "Swiss-Seedservice",
-            "address": "Route de Portalban 40",
+            "name": "Vossius \u0026 Partner",
+            "address": "Hirschg\u00E4sslein 11",
             "postBox": "",
-            "postalCode": "1567",
-            "city": "Delley",
+            "postalCode": "4010",
+            "city": "Basel",
             "country": "CH"
           }
         }
@@ -108517,6 +109062,7 @@
         "register": {
           "number": "12.2381",
           "grantOfProtection": "2012-06-30",
+          "endOfProtection": "2026-12-31",
           "maxProtectionYears": 25
         },
         "contacts": {
@@ -108724,6 +109270,58 @@
             "postalCode": "01561",
             "city": "Thiendorf",
             "country": "DE"
+          }
+        ]
+      }
+    },
+    {
+      "id": "7c7edcd9-2df5-496b-bbcf-ebb031759dc6",
+      "dossierStatus": "Finalized",
+      "breedersReference": "PPMG717.19",
+      "breedingCountry": "CH",
+      "cropCategory": "Agricultural Crops",
+      "botanicalInformation": {
+        "family": "Poaceae",
+        "genus": "Triticum L.",
+        "species": "Triticum turgidum L. subsp. dicoccum (Schrank ex Sch\u00FCbl.) Thell.",
+        "upovCode": "TRITI_TUR_DIC"
+      },
+      "plantBreedersRight": {
+        "status": "Application",
+        "request": {
+          "number": "26-3744",
+          "entryDate": "2026-09-11"
+        },
+        "contacts": {
+          "agent": {
+            "name": "Getreidez\u00FCchtung Peter Kunz",
+            "address": "Seestrasse 6",
+            "postBox": "",
+            "postalCode": "8714",
+            "city": "Feldbach",
+            "country": "CH"
+          }
+        }
+      },
+      "contacts": {
+        "owners": [
+          {
+            "name": "Getreidez\u00FCchtung Peter Kunz",
+            "address": "Seestrasse 6",
+            "postBox": "",
+            "postalCode": "8714",
+            "city": "Feldbach",
+            "country": "CH"
+          }
+        ],
+        "breeders": [
+          {
+            "name": "Getreidez\u00FCchtung Peter Kunz",
+            "address": "Seestrasse 6",
+            "postBox": "",
+            "postalCode": "8714",
+            "city": "Feldbach",
+            "country": "CH"
           }
         ]
       }
@@ -109008,6 +109606,7 @@
         "register": {
           "number": "24.3153",
           "grantOfProtection": "2024-06-30",
+          "endOfProtection": "2026-12-31",
           "maxProtectionYears": 25
         },
         "contacts": {
@@ -111114,10 +111713,15 @@
         }
       ],
       "plantBreedersRight": {
-        "status": "Application",
+        "status": "Registered",
         "request": {
           "number": "26-3706",
           "entryDate": "2026-01-30"
+        },
+        "register": {
+          "number": "26.3271",
+          "grantOfProtection": "2026-06-30",
+          "maxProtectionYears": 25
         },
         "contacts": {
           "agent": {
@@ -113777,6 +114381,7 @@
         "register": {
           "number": "26.3233",
           "grantOfProtection": "2026-01-31",
+          "endOfProtection": "2026-12-31",
           "maxProtectionYears": 25
         },
         "contacts": {
@@ -115982,11 +116587,11 @@
         },
         "contacts": {
           "agent": {
-            "name": "Swiss-Seedservice",
-            "address": "Route de Portalban 40",
+            "name": "Vossius \u0026 Partner",
+            "address": "Hirschg\u00E4sslein 11",
             "postBox": "",
-            "postalCode": "1567",
-            "city": "Delley",
+            "postalCode": "4010",
+            "city": "Basel",
             "country": "CH"
           }
         }
@@ -117130,6 +117735,7 @@
         "register": {
           "number": "26.3232",
           "grantOfProtection": "2026-01-31",
+          "endOfProtection": "2026-12-31",
           "maxProtectionYears": 25
         },
         "contacts": {
@@ -118978,11 +119584,11 @@
         },
         "contacts": {
           "agent": {
-            "name": "Swiss-Seedservice",
-            "address": "Route de Portalban 40",
+            "name": "Vossius \u0026 Partner",
+            "address": "Hirschg\u00E4sslein 11",
             "postBox": "",
-            "postalCode": "1567",
-            "city": "Delley",
+            "postalCode": "4010",
+            "city": "Basel",
             "country": "CH"
           }
         }
@@ -119839,6 +120445,7 @@
         "register": {
           "number": "02.1473",
           "grantOfProtection": "2002-06-30",
+          "endOfProtection": "2026-12-31",
           "maxProtectionYears": 30
         },
         "contacts": {
@@ -120535,11 +121142,11 @@
         },
         "contacts": {
           "agent": {
-            "name": "Swiss-Seedservice",
-            "address": "Route de Portalban 40",
+            "name": "Vossius \u0026 Partner",
+            "address": "Hirschg\u00E4sslein 11",
             "postBox": "",
-            "postalCode": "1567",
-            "city": "Delley",
+            "postalCode": "4010",
+            "city": "Basel",
             "country": "CH"
           }
         }
@@ -120745,7 +121352,7 @@
       },
       "currentlyRelevantDenomination": {
         "denomination": "Estebana",
-        "status": "Published",
+        "status": "Approved",
         "validFrom": "2026-03-31"
       },
       "denominations": [
@@ -120753,7 +121360,7 @@
           "denomination": "Estebana",
           "statusHistory": [
             {
-              "status": "Published",
+              "status": "Approved",
               "validFrom": "2026-03-31"
             },
             {
@@ -120764,10 +121371,15 @@
         }
       ],
       "plantBreedersRight": {
-        "status": "Application",
+        "status": "Registered",
         "request": {
           "number": "26-3727",
           "entryDate": "2026-03-24"
+        },
+        "register": {
+          "number": "26.3295",
+          "grantOfProtection": "2026-08-31",
+          "maxProtectionYears": 25
         },
         "contacts": {
           "agent": {
@@ -122197,6 +122809,7 @@
         "register": {
           "number": "03.1614",
           "grantOfProtection": "2003-12-31",
+          "endOfProtection": "2026-12-31",
           "maxProtectionYears": 25
         },
         "contacts": {
@@ -126432,6 +127045,7 @@
         "register": {
           "number": "15.2573",
           "grantOfProtection": "2015-07-31",
+          "endOfProtection": "2026-12-31",
           "maxProtectionYears": 25
         },
         "contacts": {
@@ -127051,6 +127665,7 @@
         "register": {
           "number": "22.2969",
           "grantOfProtection": "2022-02-28",
+          "endOfProtection": "2026-12-31",
           "maxProtectionYears": 25
         },
         "contacts": {
@@ -127467,10 +128082,10 @@
           },
           {
             "name": "IRTA - Institut de Recerca Tecnologia Agroalimentaries",
-            "address": "Carretera C-50",
+            "address": "Torre Marimon, Caldes de Montbui 08140",
             "postBox": "",
-            "postalCode": "08140",
-            "city": "Caldes de Montbui",
+            "postalCode": "8007",
+            "city": "Barcelona",
             "country": "ES"
           },
           {
@@ -127485,7 +128100,7 @@
         "breeders": [
           {
             "name": "Joan Bonany",
-            "address": "",
+            "address": "Parc de Garden - Edifici Fruitcentra",
             "postBox": "",
             "postalCode": "25003",
             "city": "Lleida",
@@ -129169,6 +129784,7 @@
         "register": {
           "number": "25.3212",
           "grantOfProtection": "2025-10-31",
+          "endOfProtection": "2026-12-31",
           "maxProtectionYears": 25
         },
         "contacts": {
@@ -130890,11 +131506,11 @@
         },
         "contacts": {
           "agent": {
-            "name": "Swiss-Seedservice",
-            "address": "Route de Portalban 40",
+            "name": "Vossius \u0026 Partner",
+            "address": "Hirschg\u00E4sslein 11",
             "postBox": "",
-            "postalCode": "1567",
-            "city": "Delley",
+            "postalCode": "4010",
+            "city": "Basel",
             "country": "CH"
           }
         }
@@ -131513,10 +132129,15 @@
         }
       ],
       "plantBreedersRight": {
-        "status": "Application",
+        "status": "Registered",
         "request": {
           "number": "25-3655",
           "entryDate": "2025-02-12"
+        },
+        "register": {
+          "number": "26.3276",
+          "grantOfProtection": "2026-07-31",
+          "maxProtectionYears": 25
         },
         "contacts": {
           "agent": {
@@ -134253,7 +134874,7 @@
         },
         "contacts": {
           "agent": {
-            "name": "Andrea Silvio Mathis Mathis Legalzone Advokatur",
+            "name": "Mathis Legalzone Advokatur Andrea Silvio Mathis",
             "address": "Basteiplatz 7",
             "postBox": "",
             "postalCode": "8001",
@@ -134326,18 +134947,23 @@
         }
       ],
       "plantBreedersRight": {
-        "status": "Application",
+        "status": "Registered",
         "request": {
           "number": "20-3361",
           "entryDate": "2020-10-13"
         },
+        "register": {
+          "number": "26.3298",
+          "grantOfProtection": "2026-09-30",
+          "maxProtectionYears": 25
+        },
         "contacts": {
           "agent": {
-            "name": "Swiss-Seedservice",
-            "address": "Route de Portalban 40",
+            "name": "Vossius \u0026 Partner",
+            "address": "Hirschg\u00E4sslein 11",
             "postBox": "",
-            "postalCode": "1567",
-            "city": "Delley",
+            "postalCode": "4010",
+            "city": "Basel",
             "country": "CH"
           }
         }
@@ -134485,6 +135111,7 @@
         "register": {
           "number": "26.3234",
           "grantOfProtection": "2026-01-31",
+          "endOfProtection": "2026-12-31",
           "maxProtectionYears": 25
         },
         "contacts": {
@@ -134831,7 +135458,7 @@
       },
       "currentlyRelevantDenomination": {
         "denomination": "Castor",
-        "status": "Published",
+        "status": "Approved",
         "validFrom": "2026-03-31"
       },
       "denominations": [
@@ -134839,7 +135466,7 @@
           "denomination": "Castor",
           "statusHistory": [
             {
-              "status": "Published",
+              "status": "Approved",
               "validFrom": "2026-03-31"
             },
             {
@@ -134850,10 +135477,15 @@
         }
       ],
       "plantBreedersRight": {
-        "status": "Application",
+        "status": "Registered",
         "request": {
           "number": "26-3726",
           "entryDate": "2026-03-24"
+        },
+        "register": {
+          "number": "26.3294",
+          "grantOfProtection": "2026-08-31",
+          "maxProtectionYears": 25
         },
         "contacts": {
           "agent": {
@@ -135260,12 +135892,12 @@
       "contacts": {
         "owners": [
           {
-            "name": "Proprietary Fruits Varieties (Contracts), LLC",
-            "address": "6920 S Cimarron Rd, Ste 100",
+            "name": "Comercial ALFA Ltda.",
+            "address": "Longitudinal Sur, Km 174,",
             "postBox": "",
-            "postalCode": "NV 89113",
-            "city": "Las Vegas",
-            "country": "US"
+            "postalCode": "3340000",
+            "city": "Teno, Curico",
+            "country": "CL"
           }
         ],
         "breeders": [
@@ -135380,7 +136012,7 @@
       },
       "currentlyRelevantDenomination": {
         "denomination": "MD02UNIBO",
-        "status": "Published",
+        "status": "Approved",
         "validFrom": "2026-05-29"
       },
       "denominations": [
@@ -135388,7 +136020,7 @@
           "denomination": "MD02UNIBO",
           "statusHistory": [
             {
-              "status": "Published",
+              "status": "Approved",
               "validFrom": "2026-05-29"
             },
             {
@@ -137009,6 +137641,7 @@
         "register": {
           "number": "02.1472",
           "grantOfProtection": "2002-06-30",
+          "endOfProtection": "2026-12-31",
           "maxProtectionYears": 30
         },
         "contacts": {
@@ -139387,7 +140020,7 @@
         },
         "contacts": {
           "agent": {
-            "name": "Andrea Silvio Mathis Mathis Legalzone Advokatur",
+            "name": "Mathis Legalzone Advokatur Andrea Silvio Mathis",
             "address": "Basteiplatz 7",
             "postBox": "",
             "postalCode": "8001",
@@ -140075,22 +140708,26 @@
       },
       "currentlyRelevantDenomination": {
         "denomination": "Rosalolam",
-        "status": "Proposed",
-        "validFrom": "2026-05-13"
+        "status": "Approved",
+        "validFrom": "2026-07-01"
       },
       "denominations": [
         {
           "denomination": "Rosalolam",
           "statusHistory": [
             {
+              "status": "Approved",
+              "validFrom": "2026-07-01"
+            },
+            {
               "status": "Proposed",
-              "validFrom": "2026-05-13"
+              "validFrom": "2026-07-01"
             }
           ]
         }
       ],
       "plantBreedersRight": {
-        "status": "None",
+        "status": "Application",
         "request": {
           "number": "26-3730",
           "entryDate": "2026-05-13"
@@ -141754,10 +142391,15 @@
         }
       ],
       "plantBreedersRight": {
-        "status": "Application",
+        "status": "Registered",
         "request": {
           "number": "24-3652",
           "entryDate": "2024-12-31"
+        },
+        "register": {
+          "number": "26.3275",
+          "grantOfProtection": "2026-07-31",
+          "maxProtectionYears": 25
         },
         "contacts": {
           "agent": {
@@ -142927,11 +143569,11 @@
         },
         "contacts": {
           "agent": {
-            "name": "Swiss-Seedservice",
-            "address": "Route de Portalban 40",
+            "name": "Vossius \u0026 Partner",
+            "address": "Hirschg\u00E4sslein 11",
             "postBox": "",
-            "postalCode": "1567",
-            "city": "Delley",
+            "postalCode": "4010",
+            "city": "Basel",
             "country": "CH"
           }
         }
@@ -145019,7 +145661,7 @@
       },
       "currentlyRelevantDenomination": {
         "denomination": "Lady Avalon",
-        "status": "Published",
+        "status": "Approved",
         "validFrom": "2026-03-24"
       },
       "denominations": [
@@ -145027,7 +145669,7 @@
           "denomination": "Lady Avalon",
           "statusHistory": [
             {
-              "status": "Published",
+              "status": "Approved",
               "validFrom": "2026-03-24"
             },
             {
@@ -145038,10 +145680,15 @@
         }
       ],
       "plantBreedersRight": {
-        "status": "Application",
+        "status": "Registered",
         "request": {
           "number": "26-3716",
           "entryDate": "2026-03-18"
+        },
+        "register": {
+          "number": "26.3285",
+          "grantOfProtection": "2026-08-31",
+          "maxProtectionYears": 25
         },
         "contacts": {
           "agent": {
@@ -145250,13 +145897,17 @@
       },
       "currentlyRelevantDenomination": {
         "denomination": "Finette",
-        "status": "Proposed",
+        "status": "Approved",
         "validFrom": "2026-04-15"
       },
       "denominations": [
         {
           "denomination": "Finette",
           "statusHistory": [
+            {
+              "status": "Approved",
+              "validFrom": "2026-04-15"
+            },
             {
               "status": "Proposed",
               "validFrom": "2026-04-15"
@@ -145272,11 +145923,11 @@
         },
         "contacts": {
           "agent": {
-            "name": "Swiss-Seedservice",
-            "address": "Route de Portalban 40",
+            "name": "Bovard AG",
+            "address": "Optingenstrasse 16",
             "postBox": "",
-            "postalCode": "1567",
-            "city": "Delley",
+            "postalCode": "3013",
+            "city": "Bern",
             "country": "CH"
           }
         }
@@ -145349,11 +146000,11 @@
         },
         "contacts": {
           "agent": {
-            "name": "Micheli \u0026 Cie SA",
-            "address": "Rue de Gen\u00E8ve 122",
+            "name": "E. Blum \u0026 Co. AG",
+            "address": "Hofwiesenstrasse 349",
             "postBox": "",
-            "postalCode": "1226",
-            "city": "Th\u00F4nex",
+            "postalCode": "8050",
+            "city": "Z\u00FCrich",
             "country": "CH"
           }
         }
@@ -146084,7 +146735,7 @@
       },
       "currentlyRelevantDenomination": {
         "denomination": "Country",
-        "status": "Published",
+        "status": "Approved",
         "validFrom": "2026-03-24"
       },
       "denominations": [
@@ -146092,7 +146743,7 @@
           "denomination": "Country",
           "statusHistory": [
             {
-              "status": "Published",
+              "status": "Approved",
               "validFrom": "2026-03-24"
             },
             {
@@ -146103,10 +146754,15 @@
         }
       ],
       "plantBreedersRight": {
-        "status": "Application",
+        "status": "Registered",
         "request": {
           "number": "26-3715",
           "entryDate": "2026-03-18"
+        },
+        "register": {
+          "number": "26.3284",
+          "grantOfProtection": "2026-08-31",
+          "maxProtectionYears": 25
         },
         "contacts": {
           "agent": {
@@ -146247,13 +146903,17 @@
       },
       "currentlyRelevantDenomination": {
         "denomination": "KLEPZ 25935",
-        "status": "Proposed",
+        "status": "Approved",
         "validFrom": "2026-05-26"
       },
       "denominations": [
         {
           "denomination": "KLEPZ 25935",
           "statusHistory": [
+            {
+              "status": "Approved",
+              "validFrom": "2026-05-26"
+            },
             {
               "status": "Proposed",
               "validFrom": "2026-05-26"
@@ -148265,6 +148925,7 @@
         "register": {
           "number": "16.2625",
           "grantOfProtection": "2016-04-30",
+          "endOfProtection": "2026-12-31",
           "maxProtectionYears": 25
         },
         "contacts": {
@@ -149205,10 +149866,10 @@
         "owners": [
           {
             "name": "IRTA - Institut de Recerca Tecnologia Agroalimentaries",
-            "address": "Carretera C-50",
+            "address": "Torre Marimon, Caldes de Montbui 08140",
             "postBox": "",
-            "postalCode": "08140",
-            "city": "Caldes de Montbui",
+            "postalCode": "8007",
+            "city": "Barcelona",
             "country": "ES"
           },
           {
@@ -149231,10 +149892,10 @@
           },
           {
             "name": "IRTA - Institut de Recerca Tecnologia Agroalimentaries",
-            "address": "Carretera C-50",
+            "address": "Torre Marimon, Caldes de Montbui 08140",
             "postBox": "",
-            "postalCode": "08140",
-            "city": "Caldes de Montbui",
+            "postalCode": "8007",
+            "city": "Barcelona",
             "country": "ES"
           }
         ]
@@ -149663,14 +150324,19 @@
         }
       ],
       "plantBreedersRight": {
-        "status": "Application",
+        "status": "Registered",
         "request": {
           "number": "23-3605",
           "entryDate": "2023-11-13"
         },
+        "register": {
+          "number": "26.3281",
+          "grantOfProtection": "2026-08-31",
+          "maxProtectionYears": 25
+        },
         "contacts": {
           "agent": {
-            "name": "Andrea Silvio Mathis Mathis Legalzone Advokatur",
+            "name": "Mathis Legalzone Advokatur Andrea Silvio Mathis",
             "address": "Basteiplatz 7",
             "postBox": "",
             "postalCode": "8001",
@@ -149823,10 +150489,15 @@
         }
       ],
       "plantBreedersRight": {
-        "status": "Application",
+        "status": "Registered",
         "request": {
           "number": "22-3528",
           "entryDate": "2022-06-15"
+        },
+        "register": {
+          "number": "26.3263",
+          "grantOfProtection": "2026-06-30",
+          "maxProtectionYears": 30
         },
         "contacts": {
           "agent": {
@@ -156712,11 +157383,11 @@
         },
         "contacts": {
           "agent": {
-            "name": "Micheli \u0026 Cie SA",
-            "address": "Rue de Gen\u00E8ve 122",
+            "name": "E. Blum \u0026 Co. AG",
+            "address": "Hofwiesenstrasse 349",
             "postBox": "",
-            "postalCode": "1226",
-            "city": "Th\u00F4nex",
+            "postalCode": "8050",
+            "city": "Z\u00FCrich",
             "country": "CH"
           }
         }
@@ -157010,7 +157681,7 @@
       },
       "currentlyRelevantDenomination": {
         "denomination": "La Vida",
-        "status": "Published",
+        "status": "Approved",
         "validFrom": "2026-03-31"
       },
       "denominations": [
@@ -157018,7 +157689,7 @@
           "denomination": "La Vida",
           "statusHistory": [
             {
-              "status": "Published",
+              "status": "Approved",
               "validFrom": "2026-03-31"
             },
             {
@@ -157029,10 +157700,15 @@
         }
       ],
       "plantBreedersRight": {
-        "status": "Application",
+        "status": "Registered",
         "request": {
           "number": "26-3724",
           "entryDate": "2026-03-23"
+        },
+        "register": {
+          "number": "26.3292",
+          "grantOfProtection": "2026-08-31",
+          "maxProtectionYears": 25
         },
         "contacts": {
           "agent": {
@@ -158970,14 +159646,19 @@
         }
       ],
       "plantBreedersRight": {
-        "status": "Application",
+        "status": "Registered",
         "request": {
           "number": "22-3517",
           "entryDate": "2022-05-03"
         },
+        "register": {
+          "number": "26.3278",
+          "grantOfProtection": "2026-08-31",
+          "maxProtectionYears": 25
+        },
         "contacts": {
           "agent": {
-            "name": "Andrea Silvio Mathis Mathis Legalzone Advokatur",
+            "name": "Mathis Legalzone Advokatur Andrea Silvio Mathis",
             "address": "Basteiplatz 7",
             "postBox": "",
             "postalCode": "8001",
@@ -159435,10 +160116,15 @@
         }
       ],
       "plantBreedersRight": {
-        "status": "Application",
+        "status": "Registered",
         "request": {
           "number": "21-3486",
           "entryDate": "2021-10-08"
+        },
+        "register": {
+          "number": "26.3299",
+          "grantOfProtection": "2026-09-30",
+          "maxProtectionYears": 30
         },
         "contacts": {
           "agent": {
@@ -162068,19 +162754,19 @@
       "contacts": {
         "owners": [
           {
-            "name": "FruitFutur A.I.E.",
-            "address": "Carretera Palau de Angelesola",
+            "name": "Fruit Futur A.I.E.",
+            "address": "Carretera Palau De Anglesola, 0 Km 1, Mollerussa",
             "postBox": "",
-            "postalCode": "0 Km 1",
-            "city": "Mollerussa",
+            "postalCode": "25230",
+            "city": "Lleida",
             "country": "ES"
           },
           {
             "name": "IRTA - Institut de Recerca Tecnologia Agroalimentaries",
-            "address": "Carretera C-50",
+            "address": "Torre Marimon, Caldes de Montbui 08140",
             "postBox": "",
-            "postalCode": "08140",
-            "city": "Caldes de Montbui",
+            "postalCode": "8007",
+            "city": "Barcelona",
             "country": "ES"
           },
           {
@@ -162358,6 +163044,77 @@
       }
     },
     {
+      "id": "b3d32238-f0d5-42a4-b920-e40270af43ac",
+      "dossierStatus": "Finalized",
+      "breedingCountry": "US",
+      "cropCategory": "Fruit and berries",
+      "botanicalInformation": {
+        "family": "Rosaceae",
+        "genus": "Prunus L.",
+        "species": "Prunus avium (L.) L.",
+        "upovCode": "PRUNU_AVI"
+      },
+      "currentlyRelevantDenomination": {
+        "denomination": "IVU 533",
+        "status": "Approved",
+        "validFrom": "2026-07-27"
+      },
+      "denominations": [
+        {
+          "denomination": "IVU 533",
+          "statusHistory": [
+            {
+              "status": "Approved",
+              "validFrom": "2026-07-27"
+            },
+            {
+              "status": "Proposed",
+              "validFrom": "2026-07-27"
+            }
+          ]
+        }
+      ],
+      "plantBreedersRight": {
+        "status": "Application",
+        "request": {
+          "number": "26-3739",
+          "entryDate": "2026-07-16"
+        },
+        "contacts": {
+          "agent": {
+            "name": "Baker McKenzie Switzerland AG",
+            "address": "Holbeinstrasse 30",
+            "postBox": "",
+            "postalCode": "8034",
+            "city": "Z\u00FCrich",
+            "country": "CH"
+          }
+        }
+      },
+      "contacts": {
+        "owners": [
+          {
+            "name": "Comercial ALFA Ltda.",
+            "address": "Longitudinal Sur, Km 174,",
+            "postBox": "",
+            "postalCode": "3340000",
+            "city": "Teno, Curico",
+            "country": "CL"
+          }
+        ],
+        "breeders": [
+          {
+            "name": "Marvin Lot Nies",
+            "address": "9206 E Kettleman Lane",
+            "postBox": "",
+            "postalCode": "95240",
+            "city": "Lodi, California",
+            "country": "US"
+          }
+        ]
+      }
+    },
+    {
       "id": "b3d781d5-e7a7-1e98-ee9c-3c79d8f2f404",
       "dossierStatus": "InProgress",
       "breedingCountry": "US",
@@ -162470,6 +163227,7 @@
         "register": {
           "number": "19.2795",
           "grantOfProtection": "2019-02-28",
+          "endOfProtection": "2026-12-31",
           "maxProtectionYears": 25
         },
         "contacts": {
@@ -169860,11 +170618,11 @@
         },
         "contacts": {
           "agent": {
-            "name": "Swiss-Seedservice",
-            "address": "Route de Portalban 40",
+            "name": "Bovard AG",
+            "address": "Optingenstrasse 16",
             "postBox": "",
-            "postalCode": "1567",
-            "city": "Delley",
+            "postalCode": "3013",
+            "city": "Bern",
             "country": "CH"
           }
         }
@@ -171455,13 +172213,17 @@
       },
       "currentlyRelevantDenomination": {
         "denomination": "Vertion",
-        "status": "Proposed",
+        "status": "Cancelled",
         "validFrom": "2026-02-03"
       },
       "denominations": [
         {
           "denomination": "Vertion",
           "statusHistory": [
+            {
+              "status": "Cancelled",
+              "validFrom": "2026-02-03"
+            },
             {
               "status": "Proposed",
               "validFrom": "2026-02-03"
@@ -175999,12 +176761,11 @@
       "contacts": {
         "owners": [
           {
-            "name": "Berrytech S.R.L.",
-            "address": "Via Piagi 10",
+            "name": "Fall Creek Farm and Nursery, Inc.",
+            "address": "Jasper-Lowell Rd. 39318",
             "postBox": "",
-            "postalCode": "38042",
-            "city": "Baselga di Pine",
-            "country": "IT"
+            "city": "Lowell OR 97452",
+            "country": "US"
           }
         ],
         "breeders": [
@@ -176954,7 +177715,7 @@
       },
       "currentlyRelevantDenomination": {
         "denomination": "Storm",
-        "status": "Published",
+        "status": "Approved",
         "validFrom": "2026-03-31"
       },
       "denominations": [
@@ -176962,7 +177723,7 @@
           "denomination": "Storm",
           "statusHistory": [
             {
-              "status": "Published",
+              "status": "Approved",
               "validFrom": "2026-03-31"
             },
             {
@@ -176973,10 +177734,15 @@
         }
       ],
       "plantBreedersRight": {
-        "status": "Application",
+        "status": "Registered",
         "request": {
           "number": "26-3722",
           "entryDate": "2026-03-23"
+        },
+        "register": {
+          "number": "26.3290",
+          "grantOfProtection": "2026-08-31",
+          "maxProtectionYears": 25
         },
         "contacts": {
           "agent": {
@@ -178808,7 +179574,7 @@
       },
       "currentlyRelevantDenomination": {
         "denomination": "Travolta",
-        "status": "Published",
+        "status": "Approved",
         "validFrom": "2026-03-31"
       },
       "denominations": [
@@ -178816,7 +179582,7 @@
           "denomination": "Travolta",
           "statusHistory": [
             {
-              "status": "Published",
+              "status": "Approved",
               "validFrom": "2026-03-31"
             },
             {
@@ -178827,10 +179593,15 @@
         }
       ],
       "plantBreedersRight": {
-        "status": "Application",
+        "status": "Registered",
         "request": {
           "number": "26-3720",
           "entryDate": "2026-03-20"
+        },
+        "register": {
+          "number": "26.3288",
+          "grantOfProtection": "2026-08-31",
+          "maxProtectionYears": 25
         },
         "contacts": {
           "agent": {
@@ -179442,6 +180213,7 @@
         "register": {
           "number": "17.2708",
           "grantOfProtection": "2017-10-31",
+          "endOfProtection": "2026-12-31",
           "maxProtectionYears": 25
         },
         "contacts": {
@@ -186466,11 +187238,11 @@
         },
         "contacts": {
           "agent": {
-            "name": "Swiss-Seedservice",
-            "address": "Route de Portalban 40",
+            "name": "Bovard AG",
+            "address": "Optingenstrasse 16",
             "postBox": "",
-            "postalCode": "1567",
-            "city": "Delley",
+            "postalCode": "3013",
+            "city": "Bern",
             "country": "CH"
           }
         }
@@ -189415,10 +190187,10 @@
         "owners": [
           {
             "name": "IRTA - Institut de Recerca Tecnologia Agroalimentaries",
-            "address": "Carretera C-50",
+            "address": "Torre Marimon, Caldes de Montbui 08140",
             "postBox": "",
-            "postalCode": "08140",
-            "city": "Caldes de Montbui",
+            "postalCode": "8007",
+            "city": "Barcelona",
             "country": "ES"
           },
           {
@@ -189441,10 +190213,10 @@
           },
           {
             "name": "IRTA - Institut de Recerca Tecnologia Agroalimentaries",
-            "address": "Carretera C-50",
+            "address": "Torre Marimon, Caldes de Montbui 08140",
             "postBox": "",
-            "postalCode": "08140",
-            "city": "Caldes de Montbui",
+            "postalCode": "8007",
+            "city": "Barcelona",
             "country": "ES"
           }
         ]
@@ -189981,6 +190753,7 @@
         "register": {
           "number": "26.3236",
           "grantOfProtection": "2026-01-31",
+          "endOfProtection": "2026-12-31",
           "maxProtectionYears": 25
         },
         "contacts": {
@@ -190427,6 +191200,7 @@
         "register": {
           "number": "16.2628",
           "grantOfProtection": "2016-05-31",
+          "endOfProtection": "2026-12-31",
           "maxProtectionYears": 25
         },
         "contacts": {
@@ -191911,6 +192685,7 @@
         "register": {
           "number": "25.3218",
           "grantOfProtection": "2025-11-30",
+          "endOfProtection": "2026-12-31",
           "maxProtectionYears": 25
         },
         "contacts": {
@@ -193028,13 +193803,17 @@
       },
       "currentlyRelevantDenomination": {
         "denomination": "KLEPP 26975",
-        "status": "Proposed",
+        "status": "Approved",
         "validFrom": "2026-05-26"
       },
       "denominations": [
         {
           "denomination": "KLEPP 26975",
           "statusHistory": [
+            {
+              "status": "Approved",
+              "validFrom": "2026-05-26"
+            },
             {
               "status": "Proposed",
               "validFrom": "2026-05-26"
@@ -195708,7 +196487,7 @@
       },
       "currentlyRelevantDenomination": {
         "denomination": "Taycan",
-        "status": "Published",
+        "status": "Approved",
         "validFrom": "2026-03-13"
       },
       "denominations": [
@@ -195716,7 +196495,7 @@
           "denomination": "Taycan",
           "statusHistory": [
             {
-              "status": "Published",
+              "status": "Approved",
               "validFrom": "2026-03-13"
             },
             {
@@ -195727,10 +196506,15 @@
         }
       ],
       "plantBreedersRight": {
-        "status": "Application",
+        "status": "Registered",
         "request": {
           "number": "26-3711",
           "entryDate": "2026-03-10"
+        },
+        "register": {
+          "number": "26.3283",
+          "grantOfProtection": "2026-08-31",
+          "maxProtectionYears": 25
         },
         "contacts": {
           "agent": {
@@ -195890,7 +196674,7 @@
         },
         "contacts": {
           "agent": {
-            "name": "Andrea Silvio Mathis Mathis Legalzone Advokatur",
+            "name": "Mathis Legalzone Advokatur Andrea Silvio Mathis",
             "address": "Basteiplatz 7",
             "postBox": "",
             "postalCode": "8001",
@@ -196180,7 +196964,7 @@
       },
       "currentlyRelevantDenomination": {
         "denomination": "Invictus",
-        "status": "Published",
+        "status": "Approved",
         "validFrom": "2026-03-31"
       },
       "denominations": [
@@ -196188,7 +196972,7 @@
           "denomination": "Invictus",
           "statusHistory": [
             {
-              "status": "Published",
+              "status": "Approved",
               "validFrom": "2026-03-31"
             },
             {
@@ -196199,10 +196983,15 @@
         }
       ],
       "plantBreedersRight": {
-        "status": "Application",
+        "status": "Registered",
         "request": {
           "number": "26-3721",
           "entryDate": "2026-03-20"
+        },
+        "register": {
+          "number": "26.3289",
+          "grantOfProtection": "2026-08-31",
+          "maxProtectionYears": 25
         },
         "contacts": {
           "agent": {
@@ -196466,6 +197255,7 @@
         "register": {
           "number": "23.3113",
           "grantOfProtection": "2023-10-31",
+          "endOfProtection": "2026-12-31",
           "maxProtectionYears": 25
         },
         "contacts": {
@@ -197066,12 +197856,11 @@
       "contacts": {
         "owners": [
           {
-            "name": "Berrytech S.R.L.",
-            "address": "Via Piagi 10",
+            "name": "Fall Creek Farm and Nursery, Inc.",
+            "address": "Jasper-Lowell Rd. 39318",
             "postBox": "",
-            "postalCode": "38042",
-            "city": "Baselga di Pine",
-            "country": "IT"
+            "city": "Lowell OR 97452",
+            "country": "US"
           }
         ],
         "breeders": [
@@ -200549,6 +201338,94 @@
       }
     },
     {
+      "id": "dffdd6aa-9527-4434-92e7-90bd9b62ada1",
+      "dossierStatus": "Finalized",
+      "breedersReference": "UEB 5586/1",
+      "breedingCountry": "CZ",
+      "cropCategory": "Fruit and berries",
+      "botanicalInformation": {
+        "family": "Rosaceae",
+        "genus": "Malus Mill.",
+        "species": "Malus domestica (Suckow) Borkh.",
+        "upovCode": "MALUS_DOM"
+      },
+      "currentlyRelevantDenomination": {
+        "denomination": "UEB 55861",
+        "status": "Approved",
+        "validFrom": "2026-07-01"
+      },
+      "denominations": [
+        {
+          "denomination": "UEB 55861",
+          "statusHistory": [
+            {
+              "status": "Approved",
+              "validFrom": "2026-07-01"
+            },
+            {
+              "status": "Proposed",
+              "validFrom": "2026-07-01"
+            }
+          ]
+        }
+      ],
+      "plantBreedersRight": {
+        "status": "Application",
+        "request": {
+          "number": "26-3736",
+          "entryDate": "2026-06-11"
+        },
+        "contacts": {
+          "agent": {
+            "name": "Robustplant GmbH Erich Dickenmann",
+            "address": "B\u00E4chistrasse 1",
+            "postBox": "",
+            "postalCode": "8566",
+            "city": "Ellighausen",
+            "country": "CH"
+          }
+        }
+      },
+      "contacts": {
+        "owners": [
+          {
+            "name": "Institute of Experimental Botany",
+            "address": "Rozvojov\u00E1 263",
+            "postBox": "",
+            "postalCode": "165 02",
+            "city": "Praha 6",
+            "country": "CZ"
+          }
+        ],
+        "breeders": [
+          {
+            "name": "Dimitrij Tyc Institute of Experimental Botany",
+            "address": "Rozvojov\u00E1 263",
+            "postBox": "",
+            "postalCode": "165 02",
+            "city": "Praha 6",
+            "country": "CZ"
+          },
+          {
+            "name": "Jan Zima Institute of Experimental Botany",
+            "address": "Rozvojov\u00E1 263",
+            "postBox": "",
+            "postalCode": "165 02",
+            "city": "Praha 6",
+            "country": "CZ"
+          },
+          {
+            "name": "Radek Cerny Institute of Experimental Botany",
+            "address": "Rozvojov\u00E1 263",
+            "postBox": "",
+            "postalCode": "165 02",
+            "city": "Praha 6",
+            "country": "CZ"
+          }
+        ]
+      }
+    },
+    {
       "id": "e0082563-c04c-ebb8-a893-0e7e8c0da4c0",
       "dossierStatus": "Finalized",
       "breedersReference": "CH111.16644",
@@ -202817,11 +203694,11 @@
         },
         "contacts": {
           "agent": {
-            "name": "Swiss-Seedservice",
-            "address": "Route de Portalban 40",
+            "name": "Vossius \u0026 Partner",
+            "address": "Hirschg\u00E4sslein 11",
             "postBox": "",
-            "postalCode": "1567",
-            "city": "Delley",
+            "postalCode": "4010",
+            "city": "Basel",
             "country": "CH"
           }
         }
@@ -203307,6 +204184,7 @@
         "register": {
           "number": "17.2690",
           "grantOfProtection": "2017-06-30",
+          "endOfProtection": "2026-12-31",
           "maxProtectionYears": 25
         },
         "contacts": {
@@ -203494,6 +204372,81 @@
             "postalCode": "56410",
             "city": "Montabaur",
             "country": "DE"
+          }
+        ]
+      }
+    },
+    {
+      "id": "e3195c08-9223-4dfd-a406-ed7ca51fb763",
+      "dossierStatus": "Finalized",
+      "breedersReference": "abb 138",
+      "breedingCountry": "NL",
+      "tradeNames": [
+        "Neema"
+      ],
+      "cropCategory": "Fruit and berries",
+      "botanicalInformation": {
+        "family": "Rosaceae",
+        "genus": "Rubus L.",
+        "species": "Rubus idaeus L.",
+        "upovCode": "RUBUS_IDA"
+      },
+      "currentlyRelevantDenomination": {
+        "denomination": "ABB 138",
+        "status": "Approved",
+        "validFrom": "2026-07-16"
+      },
+      "denominations": [
+        {
+          "denomination": "ABB 138",
+          "statusHistory": [
+            {
+              "status": "Approved",
+              "validFrom": "2026-07-16"
+            },
+            {
+              "status": "Proposed",
+              "validFrom": "2026-07-16"
+            }
+          ]
+        }
+      ],
+      "plantBreedersRight": {
+        "status": "Application",
+        "request": {
+          "number": "26-3737",
+          "entryDate": "2026-06-24"
+        },
+        "contacts": {
+          "agent": {
+            "name": "CAA Etudes et Services SA Guillermo Garcia Corral",
+            "address": "Rue de Fribourg 8",
+            "postBox": "",
+            "postalCode": "1800",
+            "city": "Vevey",
+            "country": "CH"
+          }
+        }
+      },
+      "contacts": {
+        "owners": [
+          {
+            "name": "Allberry B.V.",
+            "address": "Architronlaan 1",
+            "postBox": "",
+            "postalCode": "5321",
+            "city": "JJ Hedel",
+            "country": "NL"
+          }
+        ],
+        "breeders": [
+          {
+            "name": "Niels Arts",
+            "address": "Kerkweg 28",
+            "postBox": "",
+            "postalCode": "1432 EJ",
+            "city": "Aalsmeer",
+            "country": "NL"
           }
         ]
       }
@@ -204315,7 +205268,7 @@
       "currentlyRelevantDenomination": {
         "denomination": "Camelot",
         "status": "Approved",
-        "validFrom": "2026-01-27"
+        "validFrom": "2026-01-28"
       },
       "denominations": [
         {
@@ -204323,20 +205276,25 @@
           "statusHistory": [
             {
               "status": "Approved",
-              "validFrom": "2026-01-27"
+              "validFrom": "2026-01-28"
             },
             {
               "status": "Proposed",
-              "validFrom": "2026-01-27"
+              "validFrom": "2026-01-28"
             }
           ]
         }
       ],
       "plantBreedersRight": {
-        "status": "Application",
+        "status": "Registered",
         "request": {
           "number": "26-3705",
           "entryDate": "2026-01-27"
+        },
+        "register": {
+          "number": "26.3270",
+          "grantOfProtection": "2026-06-30",
+          "maxProtectionYears": 30
         },
         "contacts": {
           "agent": {
@@ -207843,11 +208801,11 @@
         },
         "contacts": {
           "agent": {
-            "name": "Swiss-Seedservice",
-            "address": "Route de Portalban 40",
+            "name": "Bovard AG",
+            "address": "Optingenstrasse 16",
             "postBox": "",
-            "postalCode": "1567",
-            "city": "Delley",
+            "postalCode": "3013",
+            "city": "Bern",
             "country": "CH"
           }
         }
@@ -208586,13 +209544,17 @@
       },
       "currentlyRelevantDenomination": {
         "denomination": "Fardao",
-        "status": "Proposed",
+        "status": "Approved",
         "validFrom": "2026-04-15"
       },
       "denominations": [
         {
           "denomination": "Fardao",
           "statusHistory": [
+            {
+              "status": "Approved",
+              "validFrom": "2026-04-15"
+            },
             {
               "status": "Proposed",
               "validFrom": "2026-04-15"
@@ -208608,11 +209570,11 @@
         },
         "contacts": {
           "agent": {
-            "name": "Swiss-Seedservice",
-            "address": "Route de Portalban 40",
+            "name": "Bovard AG",
+            "address": "Optingenstrasse 16",
             "postBox": "",
-            "postalCode": "1567",
-            "city": "Delley",
+            "postalCode": "3013",
+            "city": "Bern",
             "country": "CH"
           }
         }
@@ -209273,6 +210235,7 @@
         "register": {
           "number": "19.2796",
           "grantOfProtection": "2019-02-28",
+          "endOfProtection": "2026-12-31",
           "maxProtectionYears": 25
         },
         "contacts": {
@@ -210120,6 +211083,78 @@
             "postBox": "Postfach 30",
             "postalCode": "9214",
             "city": "Kradolf",
+            "country": "CH"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ebcdf124-14bd-48d2-883c-4450ddc86a39",
+      "dossierStatus": "Finalized",
+      "breedersReference": "EWTZ114.14",
+      "breedingCountry": "CH",
+      "cropCategory": "Agricultural Crops",
+      "botanicalInformation": {
+        "family": "Poaceae",
+        "genus": "Triticum L.",
+        "species": "Triticum aestivum L.",
+        "upovCode": "TRITI_AES"
+      },
+      "currentlyRelevantDenomination": {
+        "denomination": "Merun",
+        "status": "Approved",
+        "validFrom": "2026-07-24"
+      },
+      "denominations": [
+        {
+          "denomination": "Merun",
+          "statusHistory": [
+            {
+              "status": "Approved",
+              "validFrom": "2026-07-24"
+            },
+            {
+              "status": "Proposed",
+              "validFrom": "2026-07-24"
+            }
+          ]
+        }
+      ],
+      "plantBreedersRight": {
+        "status": "Application",
+        "request": {
+          "number": "26-3740",
+          "entryDate": "2026-07-15"
+        },
+        "contacts": {
+          "agent": {
+            "name": "Getreidez\u00FCchtung Peter Kunz",
+            "address": "Seestrasse 6",
+            "postBox": "",
+            "postalCode": "8714",
+            "city": "Feldbach",
+            "country": "CH"
+          }
+        }
+      },
+      "contacts": {
+        "owners": [
+          {
+            "name": "Getreidez\u00FCchtung Peter Kunz",
+            "address": "Seestrasse 6",
+            "postBox": "",
+            "postalCode": "8714",
+            "city": "Feldbach",
+            "country": "CH"
+          }
+        ],
+        "breeders": [
+          {
+            "name": "Getreidez\u00FCchtung Peter Kunz",
+            "address": "Seestrasse 6",
+            "postBox": "",
+            "postalCode": "8714",
+            "city": "Feldbach",
             "country": "CH"
           }
         ]
@@ -211513,11 +212548,11 @@
         },
         "contacts": {
           "agent": {
-            "name": "Swiss-Seedservice",
-            "address": "Route de Portalban 40",
+            "name": "Bovard AG",
+            "address": "Optingenstrasse 16",
             "postBox": "",
-            "postalCode": "1567",
-            "city": "Delley",
+            "postalCode": "3013",
+            "city": "Bern",
             "country": "CH"
           }
         }
@@ -215210,11 +216245,11 @@
         },
         "contacts": {
           "agent": {
-            "name": "Swiss-Seedservice",
-            "address": "Route de Portalban 40",
+            "name": "Bovard AG",
+            "address": "Optingenstrasse 16",
             "postBox": "",
-            "postalCode": "1567",
-            "city": "Delley",
+            "postalCode": "3013",
+            "city": "Bern",
             "country": "CH"
           }
         }
@@ -216695,10 +217730,15 @@
         }
       ],
       "plantBreedersRight": {
-        "status": "Application",
+        "status": "Registered",
         "request": {
           "number": "25-3673",
           "entryDate": "2025-05-06"
+        },
+        "register": {
+          "number": "26.3302",
+          "grantOfProtection": "2026-11-30",
+          "maxProtectionYears": 25
         },
         "contacts": {
           "agent": {
@@ -218166,6 +219206,7 @@
         "register": {
           "number": "16.2629",
           "grantOfProtection": "2016-05-31",
+          "endOfProtection": "2026-12-31",
           "maxProtectionYears": 25
         },
         "contacts": {
@@ -222712,7 +223753,7 @@
       },
       "currentlyRelevantDenomination": {
         "denomination": "SH C 2030",
-        "status": "Published",
+        "status": "Approved",
         "validFrom": "2026-03-31"
       },
       "denominations": [
@@ -222720,7 +223761,7 @@
           "denomination": "SH C 2030",
           "statusHistory": [
             {
-              "status": "Published",
+              "status": "Approved",
               "validFrom": "2026-03-31"
             },
             {
@@ -222731,10 +223772,15 @@
         }
       ],
       "plantBreedersRight": {
-        "status": "Application",
+        "status": "Registered",
         "request": {
           "number": "26-3723",
           "entryDate": "2026-03-23"
+        },
+        "register": {
+          "number": "26.3291",
+          "grantOfProtection": "2026-08-31",
+          "maxProtectionYears": 25
         },
         "contacts": {
           "agent": {
@@ -224078,12 +225124,11 @@
       "contacts": {
         "owners": [
           {
-            "name": "Berrytech S.R.L.",
-            "address": "Via Piagi 10",
+            "name": "Fall Creek Farm and Nursery, Inc.",
+            "address": "Jasper-Lowell Rd. 39318",
             "postBox": "",
-            "postalCode": "38042",
-            "city": "Baselga di Pine",
-            "country": "IT"
+            "city": "Lowell OR 97452",
+            "country": "US"
           }
         ],
         "breeders": [
@@ -224140,6 +225185,7 @@
         "register": {
           "number": "26.3225",
           "grantOfProtection": "2026-01-31",
+          "endOfProtection": "2026-12-31",
           "maxProtectionYears": 25
         },
         "contacts": {
@@ -225495,14 +226541,19 @@
         }
       ],
       "plantBreedersRight": {
-        "status": "Application",
+        "status": "Registered",
         "request": {
           "number": "26-3702",
           "entryDate": "2026-01-13"
         },
+        "register": {
+          "number": "26.3267",
+          "grantOfProtection": "2026-06-30",
+          "maxProtectionYears": 25
+        },
         "contacts": {
           "agent": {
-            "name": "Andrea Silvio Mathis Mathis Legalzone Advokatur",
+            "name": "Mathis Legalzone Advokatur Andrea Silvio Mathis",
             "address": "Basteiplatz 7",
             "postBox": "",
             "postalCode": "8001",
@@ -225845,13 +226896,17 @@
       },
       "currentlyRelevantDenomination": {
         "denomination": "Sonette",
-        "status": "Proposed",
+        "status": "Approved",
         "validFrom": "2026-03-19"
       },
       "denominations": [
         {
           "denomination": "Sonette",
           "statusHistory": [
+            {
+              "status": "Approved",
+              "validFrom": "2026-03-19"
+            },
             {
               "status": "Proposed",
               "validFrom": "2026-03-19"
@@ -226032,6 +227087,7 @@
         "register": {
           "number": "18.2763",
           "grantOfProtection": "2018-10-31",
+          "endOfProtection": "2026-12-31",
           "maxProtectionYears": 30
         },
         "contacts": {
